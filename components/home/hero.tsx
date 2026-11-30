@@ -11,12 +11,12 @@ export default function Hero() {
       <div className="hero-shade" />
       <div className="wrap">
         <div className="hero-content">
-          <div className="eyebrow hero-eyebrow" style={{ fontWeight: 700, textAlign: "left" }}>
+          <div className="eyebrow hero-eyebrow">
             Medicaid Accepted
           </div>
           <h1>
-            <span>Your Trusted Partner in</span>
-            <span className="gold">Ambulette Services</span>
+            <span>Your Trusted Partner </span>
+            <span className="gold">in Ambulette Services</span>
           </h1>
           <p>
             We provide reliable and comfortable ambulette service NYC and non-emergency ambulette transportation

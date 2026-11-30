@@ -46,13 +46,13 @@ nav a:hover::after,nav a.active::after{width:100%}
 .ecg{position:absolute;left:0;top:18%;width:60%;opacity:.25;pointer-events:none}
 #scene{position:absolute;inset:0;width:100%;height:100%}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:160px;background:linear-gradient(transparent,var(--blue-900))}
-.hero-content{position:relative;z-index:2;max-width:560px;padding-top:40px;margin-top:-6vh}
+.hero-content{position:relative;z-index:2;max-width:740px;padding-top:40px;margin-top:-6vh}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-light);margin-bottom:22px}
 .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
-.hero-eyebrow{padding:10px 14px;border-radius:9999px;background:#e3ca91;color:#08111c}
-.hero-eyebrow::before{background:#08111c}
-.hero h1{font-size:clamp(2.4rem,5.6vw,4.4rem);line-height:1.08;margin-bottom:24px;text-shadow:0 8px 40px rgba(0,0,0,.4)}
-.hero h1 span{display:block}
+.hero-eyebrow{justify-content:center;gap:0;padding:10px 22px;border-radius:9999px;background:#e3ca91;color:#08111c;font-size:.72rem;font-weight:700;letter-spacing:.22em;box-shadow:0 8px 24px rgba(200,167,101,.18)}
+.hero-eyebrow::before{display:none}
+.hero h1{font-size: clamp(1.8rem, 6.5vw, 4.5rem);line-height:1.08;margin-bottom:24px;text-shadow:0 8px 40px rgba(0,0,0,.4)}
+.hero h1 span{display:block;white-space:nowrap}
 .hero p{font-size:1.1rem;color:var(--muted);margin-bottom:38px;max-width:560px}
 .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
 .badge-247{position:absolute;right:6%;top:18%;z-index:2;padding:18px 24px;border-radius:18px;border:1px solid rgba(200,167,101,.4);background:rgba(16,28,42,.55);backdrop-filter:blur(10px);text-align:center;animation:float 6s ease-in-out infinite}
@@ -391,7 +391,7 @@ footer li a:hover{color:var(--gold-light)}
 /* Keep the hero content on the same visual left edge as the header logo. */
 @media(min-width:961px){
   .hero>.wrap{max-width:none;width:100%;padding-left:clamp(76px,12vw,180px);padding-right:24px}
-  .hero-content{max-width:600px}
+  .hero-content{max-width:900px}
 }
 .hero-stats{display:flex;gap:14px;flex-wrap:wrap;list-style:none;margin-top:42px;opacity:0;animation:rise 1s ease forwards 1.9s}
 .hero-stats li{padding:14px 20px;border-radius:16px;border:1px solid rgba(200,167,101,.35);background:rgba(16,28,42,.6);backdrop-filter:blur(10px);min-width:132px;transform:perspective(500px) rotateY(8deg);transition:.4s;box-shadow:0 14px 34px rgba(0,0,0,.35)}
@@ -401,7 +401,7 @@ footer li a:hover{color:var(--gold-light)}
 @media(max-width:960px){.hero-stats{margin-top:30px}.hero-stats li{min-width:0;flex:1;padding:12px 14px;transform:none}.hero-stats strong{font-size:1.25rem}}
 /* keep the van clear of the headline on laptop-size screens */
 @media(min-width:961px) and (max-width:1500px){.stage{height:74%;right:-16vw}}
-@media(min-width:961px) and (max-width:1200px){.stage{height:62%;right:-20vw}.hero-content{max-width:520px}}
+@media(min-width:961px) and (max-width:1200px){.stage{height:62%;right:-20vw}.hero-content{max-width:700px}}
 
 /* ===== Multi-page additions ===== */
 main{display:block}
