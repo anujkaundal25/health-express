@@ -365,9 +365,9 @@ footer li a:hover{color:var(--gold-light)}
   .map-wrap{height:300px}
 }
 
-/* Hero: anchor text to the left edge on desktop so it doesn't drift over the van on wide screens */
+/* Keep the hero content on the same visual left edge as the header logo. */
 @media(min-width:961px){
-  .hero>.wrap{max-width:none;width:100%;padding-left:clamp(24px,6vw,140px);padding-right:24px}
+  .hero>.wrap{max-width:none;width:100%;padding-left:clamp(76px,12vw,180px);padding-right:24px}
   .hero-content{max-width:600px}
 }
 .hero-stats{display:flex;gap:14px;flex-wrap:wrap;list-style:none;margin-top:42px;opacity:0;animation:rise 1s ease forwards 1.9s}
