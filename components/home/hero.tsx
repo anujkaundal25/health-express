@@ -11,7 +11,9 @@ export default function Hero() {
       <div className="hero-shade" />
       <div className="wrap">
         <div className="hero-content">
-          <div className="eyebrow">NYC Medical Transport</div>
+          <div className="eyebrow hero-eyebrow" style={{ fontWeight: 700, textAlign: "left" }}>
+            Medicaid Accepted
+          </div>
           <h1>
             <span>Your Trusted Partner in</span>
             <span className="gold">Ambulette Services</span>

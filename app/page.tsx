@@ -1,7 +1,7 @@
 import About from "@/components/home/about";
 import BookStrip from "@/components/home/book-strip";
-import FacilitiesServices from "@/components/home/facilities-services";
 import Hero from "@/components/home/hero";
+import MainCustomer from "@/components/home/MainCustomer";
 import Marquee from "@/components/home/marquee";
 import PhotoBand from "@/components/home/photo-band";
 import PrivatePayTransportation from "@/components/home/private-pay-transportation";
@@ -31,7 +31,7 @@ export default function HomePage() {
       <PhotoBand />
       <ScheduleForm />
       <TransportServices />
-      {/* <FacilitiesServices /> */}
+      <MainCustomer />
       <PrivatePayTransportation />
       {/* <Faq /> */}
       <AreaMap showMap={false} />
