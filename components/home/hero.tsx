@@ -1,5 +1,6 @@
 import Hero3D from "@/components/shared/hero-3d";
 import { site } from "@/components/data/site";
+import { Icon } from "@/components/shared/icons";
 
 export default function Hero() {
   return (
@@ -12,7 +13,10 @@ export default function Hero() {
       <div className="wrap">
         <div className="hero-content">
           <div className="eyebrow hero-eyebrow">
-            Medicaid Accepted
+            <span className="hero-eyebrow-icon">
+              <Icon name="shield" />
+            </span>
+            <span>MEDICAID &amp; MAS ACCEPTED</span>
           </div>
           <h1>
             <span>Your Trusted Partner </span>
