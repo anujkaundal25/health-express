@@ -21,9 +21,9 @@ export default function WorkPartners() {
                   fill
                   sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 960px) calc(50vw - 34px), 276px"
                 />
-                <div className="partner-icon" aria-hidden="true">
-                  <Icon name={partner.icon} />
-                </div>
+              </div>
+              <div className="partner-icon" aria-hidden="true">
+                <Icon name={partner.icon} />
               </div>
               <div className="partner-content">
                 <h3>{partner.name}</h3>

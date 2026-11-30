@@ -4,7 +4,7 @@ import { Icon } from "@/components/shared/icons";
 
 export default function TransportServices() {
   return (
-    <section style={{ paddingTop: 40 }}>
+    <section className="transport-services-section" style={{ paddingTop: 40 }}>
       <div className="wrap">
         <div className="sec-head reveal">
           <h2>Health Express Ambulette <span className="gold">Transportation Services</span></h2>
