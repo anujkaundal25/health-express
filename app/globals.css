@@ -227,7 +227,7 @@ footer li a:hover{color:var(--gold-light)}
 #glow{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(200,167,101,.12),transparent 65%);transition:transform .15s}
 @media(hover:none){#glow{display:none}}
 /* MARQUEE */
-.marquee{overflow:hidden;border-block:1px solid rgba(200,167,101,.3);background:linear-gradient(90deg,#101c2a,#182636,#101c2a);margin-top:70px;padding:18px 0;transform:rotate(-1.2deg)}
+.marquee{overflow:hidden;border-block:1px solid rgba(200,167,101,.3);background:linear-gradient(90deg,#101c2a,#182636,#101c2a);margin-top:70px;padding:18px 0}
 .marquee-track{display:flex;gap:48px;width:max-content;animation:scrollx 28s linear infinite;font-family:var(--font-oswald);font-size:1.25rem;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
 .marquee-track span{display:flex;align-items:center;gap:48px}
 .marquee-track span::after{content:"✚";color:#c8102e;font-size:.9rem}
