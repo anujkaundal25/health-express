@@ -42,7 +42,7 @@ export default function BrooklynPage() {
       <Neighborhoods list={brooklynNeighborhoods} title={<>Brooklyn neighborhoods <span className="gold">we serve</span></>} />
       <ServicesGrid />
       <Faq />
-      <AreaMap />
+      <AreaMap showMap={false} />
     </>
   );
 }

@@ -33,7 +33,7 @@ export default function SouthBrooklynPage() {
       </Split>
       <Neighborhoods list={brooklynNeighborhoods} title={<>We cover <span className="gold">all of Brooklyn</span></>} />
       <ServicesGrid />
-      <AreaMap />
+      <AreaMap showMap={false} />
     </>
   );
 }

@@ -326,8 +326,13 @@ export const steps = [
   { title: "Driver calls you", text: "Your driver will call you 15 minutes prior to your pickup." },
 ];
 
-// Photos from health-express-rho.vercel.app (downloaded by `npm run fetch-images`)
-export const fleetPhotos = Array.from({ length: 7 }, (_, i) => `/images/fleet/van-${i + 1}.jpg`);
+export const fleetPhotos = [
+  "/images/home/ambulance-service.jpeg",
+  "/images/home/stairs-assist.jpg",
+  "/images/home/wheelchair-lift.jpg",
+  "/images/home/work1.webp",
+  "/images/home/work4.webp",
+];
 
 export const bookingOptions = ["Livery", "Ambulette", "Wheelchair", "Stretcher", "2 Man Assist"];
 export const contactLocations = ["Brooklyn", "Staten Island", "Queens", "Manhattan"];

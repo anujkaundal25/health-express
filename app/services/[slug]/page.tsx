@@ -94,7 +94,7 @@ export default async function ServicePage({ params }: Props) {
           </div>
           <aside className="svc-side">
             <div className="side-card reveal">
-              <h3>Book this ride</h3>
+              <h3>Book this Services</h3>
               <p>Same day request? Call <a href={site.phoneHref}>{site.phone}</a> — we’re open 24/7.</p>
               <ScheduleFullForm />
             </div>

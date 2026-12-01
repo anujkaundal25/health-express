@@ -7,7 +7,7 @@ const FALLBACK = "/images/home/fleet-hero.jpg";
 /** Rotating 3D ring of real fleet photos. Pauses on hover. */
 export default function FleetCarousel() {
   const n = fleetPhotos.length;
-  const radius = 420; // distance of each photo from the ring centre (px)
+  const radius = 300; // distance of each photo from the ring centre (px)
   return (
     <section className="gallery" aria-label="Our fleet photos">
       <div className="wrap">
