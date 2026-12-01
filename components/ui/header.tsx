@@ -43,7 +43,11 @@ export default function Header() {
         <nav aria-label="Main">
           <ul id="menu" className={open ? "show" : ""}>
             {nav.map((item) => (
-              <li key={item.label} className={item.children ? `has-sub${sub === item.label ? " sub-open" : ""}` : ""}>
+              <li
+                key={item.label}
+                className={item.children ? `has-sub${sub === item.label ? " sub-open" : ""}` : ""}
+                onMouseLeave={item.children ? () => setSub(null) : undefined}
+              >
                 <Link href={item.href} className={isActive(item.href, item.children) ? "active" : ""}>
                   {item.label}
                 </Link>

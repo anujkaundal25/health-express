@@ -425,7 +425,7 @@ nav li{position:relative}
 .sub-toggle{background:none;border:none;color:var(--gold);font-size:.8rem;cursor:pointer;padding:0 0 0 4px}
 .sub-menu{display:block;position:absolute;top:calc(100% + 18px);left:-18px;min-width:270px;list-style:none;padding:10px;border-radius:14px;background:rgba(8,17,28,.97);border:1px solid rgba(200,167,101,.35);box-shadow:0 24px 60px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(8px) perspective(600px) rotateX(-8deg);transform-origin:top;transition:.25s;z-index:60}
 .sub-menu::before{content:"";position:absolute;inset:-20px 0 auto 0;height:20px}
-.has-sub:hover .sub-menu,.has-sub:focus-within .sub-menu{opacity:1;visibility:visible;transform:none}
+.has-sub:hover .sub-menu,.has-sub.sub-open .sub-menu{opacity:1;visibility:visible;transform:none}
 .sub-menu a{display:block;padding:10px 14px;border-radius:9px;font-size:.88rem;color:var(--text)}
 .sub-menu a::after{display:none}
 .sub-menu a:hover,.sub-menu a.active{background:rgba(200,167,101,.12);color:var(--gold-light)}
