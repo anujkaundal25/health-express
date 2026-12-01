@@ -389,6 +389,8 @@ footer li a:hover{color:var(--gold-light)}
 .fab a:hover{transform:translateY(-4px) scale(1.06)}
 .fab .fab-call{background:var(--gold-grad);color:var(--blue-900)}
 .fab .fab-wa{background:#25d366;color:#fff}
+.fab .fab-sms{background:#4388e8;color:#fff}
+.fab-sms svg{width:26px;height:26px}
 .fab svg{width:26px;height:26px}
 .form-msg.err{color:#ff8a8a}
 .btn[disabled]{opacity:.6;pointer-events:none}

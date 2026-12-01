@@ -10,6 +10,7 @@ export const site = {
     "Safe, reliable ambulette services NYC and medical transportation services NYC for doctor visits, hospital transfers and non-emergency travel. Medicaid accepted. Open 24/7.",
   phone: "+1 (917)-514-3080",
   phoneHref: "tel:+19175143080",
+  smsHref: "sms:+19175143080",
   whatsapp: "https://wa.me/19175143080",
   email: "info@healthexpressambulette.com",
   address: {
