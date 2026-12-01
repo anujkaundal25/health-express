@@ -22,16 +22,14 @@ export default function DriverPage() {
         cta={false}
       />
       <section style={{ paddingTop: 70 }}>
-        <div className="wrap svc-layout">
-          <div className="reveal"><DriverForm /></div>
-          <aside className="svc-side">
-            <div className="side-card reveal">
-              <h3>What you’ll need</h3>
-              <ul className="ticks">
-                {driverRequirements.map((r) => <li key={r}>{r}</li>)}
-              </ul>
-              <p style={{ marginTop: 16 }}>Questions? Call <a href={site.phoneHref}>{site.phone}</a> or email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
-            </div>
+        <div className="wrap">
+          <DriverForm />
+          <aside className="side-card reveal" style={{ maxWidth: 760, margin: "28px auto 0" }}>
+            <h3>What you’ll need</h3>
+            <ul className="ticks">
+              {driverRequirements.map((r) => <li key={r}>{r}</li>)}
+            </ul>
+            <p style={{ marginTop: 16 }}>Questions? Call <a href={site.phoneHref}>{site.phone}</a> or email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
           </aside>
         </div>
       </section>

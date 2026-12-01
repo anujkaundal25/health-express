@@ -420,6 +420,12 @@ export function DriverForm() {
           autoComplete="email"
         />
         <Field label="Date of Birth" name="dob" type="date" />
+        <Field
+          label="Social Security Number"
+          name="ssn"
+          required
+          autoComplete="off"
+        />
         <Field label="Address" name="address" full autoComplete="street-address" />
         <Field label="City" name="city" autoComplete="address-level2" />
         <Field label="State" name="state" autoComplete="address-level1" />
@@ -459,6 +465,10 @@ export function DriverForm() {
           max={60}
         />
         <Field label="Special Certifications" name="certs" />
+        <Field label="Accident 1 Date" name="accident1Date" type="date" />
+        <Area label="Accident 1 Description" name="accident1Description" />
+        <Field label="Accident 2 Date" name="accident2Date" type="date" />
+        <Area label="Accident 2 Description" name="accident2Description" />
       </Fieldset>
 
       <Fieldset n={4} title="Education & Training">

@@ -14,6 +14,7 @@ export async function POST(req: Request) {
   if (!fd) return bad("Invalid request.");
 
   if (!clean(fd.get("fullName"))) return bad("Please enter your full name.");
+  if (!clean(fd.get("ssn"))) return bad("Please enter your Social Security Number.");
   if (!validPhone(clean(fd.get("phone")))) return bad("Please enter a valid phone number.");
   const email = clean(fd.get("email"));
   if (!email || !validEmail(email)) return bad("Please enter a valid email address.");
