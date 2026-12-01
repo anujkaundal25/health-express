@@ -23,14 +23,14 @@ export default function DriverPage() {
       />
       <section style={{ paddingTop: 70 }}>
         <div className="wrap">
-          <DriverForm />
-          <aside className="side-card reveal" style={{ maxWidth: 760, margin: "28px auto 0" }}>
+          <aside className="side-card reveal" style={{ maxWidth: 760, margin: "0 auto 28px" }}>
             <h3>What you’ll need</h3>
             <ul className="ticks">
               {driverRequirements.map((r) => <li key={r}>{r}</li>)}
             </ul>
             <p style={{ marginTop: 16 }}>Questions? Call <a href={site.phoneHref}>{site.phone}</a> or email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
           </aside>
+          <DriverForm />
         </div>
       </section>
     </>
