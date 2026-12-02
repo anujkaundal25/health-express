@@ -1,6 +1,6 @@
 export type Web3FormsType = "booking" | "contact";
 
-const ACCESS_KEY = "38564f66-8b2d-45a2-8756-75fe93df1fe3";
+const ACCESS_KEY = "d7803011-82d4-497f-ab9e-616ba54aa211";
 const ENDPOINT = "https://api.web3forms.com/submit";
 
 export async function submitWeb3Forms(
