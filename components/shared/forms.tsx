@@ -32,7 +32,7 @@ function useSubmit(
       if (web3FormsType) {
         await submitWeb3Forms(
           web3FormsType,
-          Object.fromEntries(formData.entries())
+          asMultipart ? formData : Object.fromEntries(formData.entries())
         );
       } else {
         if (!endpoint) throw new Error("Form submission is unavailable.");
@@ -377,9 +377,10 @@ function Fieldset({
 
 export function DriverForm() {
   const { status, msg, onSubmit } = useSubmit(
-    "/api/driver",
+    null,
     "Thank you for applying! Our team will review your application and contact you.",
-    true
+    true,
+    "driver"
   );
   const [fileErr, setFileErr] = useState("");
 
