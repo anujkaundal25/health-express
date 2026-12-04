@@ -50,4 +50,15 @@ These URLs are the same as on the current site, so Google rankings carry over. S
 - **Upload size:** Vercel limits a request to about 4.5 MB, so the form keeps the three documents under 4 MB in total.
 
 ## Deploy
+### cPanel (static hosting)
+This project is configured for static export. It does not need Node.js running on cPanel.
+
+1. On your computer, run `npm ci` and then `npm run build`. The finished website is created in `out/`.
+2. In cPanel, open **File Manager** and go to your domain's document root (usually `public_html/`; addon domains may use a different folder).
+3. Upload **the contents of `out/`** into that document root, including `index.html` and the `_next/` folder. Do not upload the `out/` folder itself, or the site will be under `/out/` instead of at your domain.
+4. For later updates, build again and upload the new `out/` contents, replacing the old files.
+
+The forms submit directly to Web3Forms from the browser. A static cPanel deployment does not run Next.js API routes or other server-side code.
+
+### Vercel
 Push to GitHub and import the repo in Vercel. No other settings are needed.

@@ -376,22 +376,18 @@ function Fieldset({
 }
 
 export function DriverForm() {
-  const { status, msg, onSubmit } = useSubmit(
-    null,
-    "Thank you for applying! Our team will review your application and contact you.",
-    true,
-    "driver"
-  );
+  const [status, setStatus] = useState<Status>("idle");
+  const [msg, setMsg] = useState("");
   const [fileErr, setFileErr] = useState("");
 
-  const handle = (e: FormEvent<HTMLFormElement>) => {
+  const handle = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
     const files = Array.from(
       e.currentTarget.querySelectorAll<HTMLInputElement>('input[type="file"]')
     ).flatMap((input) => Array.from(input.files ?? []));
     const total = files.reduce((size, file) => size + file.size, 0);
 
     if (total > MAX_TOTAL) {
-      e.preventDefault();
       setFileErr(
         `Your documents are ${(total / 1048576).toFixed(1)} MB in total. Please keep all three under 4 MB together (a phone photo or compressed PDF works), or email them to ${site.email}.`
       );
@@ -399,7 +395,112 @@ export function DriverForm() {
     }
 
     setFileErr("");
-    onSubmit(e);
+    setStatus("sending");
+    setMsg("");
+
+    const form = e.currentTarget;
+    const source = new FormData(form);
+    const payload = new FormData();
+
+    for (const [key, value] of source.entries()) {
+      if (
+        key.startsWith("emp") ||
+        key.startsWith("ref") ||
+        key.startsWith("em") ||
+        key.startsWith("doc") ||
+        key === "certify"
+      ) {
+        continue;
+      }
+      if (typeof value === "string") payload.append(key, value);
+    }
+
+    payload.append(
+      "employmentHistory",
+      JSON.stringify(
+        [1, 2, 3].map((index) => ({
+          from: source.get(`emp${index}From`)?.toString() ?? "",
+          to: source.get(`emp${index}To`)?.toString() ?? "",
+          name: source.get(`emp${index}Name`)?.toString() ?? "",
+          address: source.get(`emp${index}Address`)?.toString() ?? "",
+          contact: source.get(`emp${index}Contact`)?.toString() ?? "",
+          title: source.get(`emp${index}Title`)?.toString() ?? "",
+          responsibilities: source.get(`emp${index}Duties`)?.toString() ?? "",
+          reason: source.get(`emp${index}Reason`)?.toString() ?? "",
+        }))
+      )
+    );
+
+    payload.append(
+      "references",
+      JSON.stringify(
+        [1, 2, 3].map((index) => ({
+          name: source.get(`ref${index}Name`)?.toString() ?? "",
+          contact: source.get(`ref${index}Contact`)?.toString() ?? "",
+          relationship: source.get(`ref${index}Relation`)?.toString() ?? "",
+        }))
+      )
+    );
+
+    payload.append(
+      "emergencyContact",
+      JSON.stringify({
+        name: source.get("emName")?.toString() ?? "",
+        relationship: source.get("emRelation")?.toString() ?? "",
+        phoneNumber: source.get("emPhone")?.toString() ?? "",
+      })
+    );
+
+    const license = source.get("docLicense");
+    const ssn = source.get("docSsn");
+    const medical = source.get("docMedical");
+    if (license instanceof File) payload.append("driverLicense", license);
+    if (ssn instanceof File) payload.append("ssnCard", ssn);
+    if (medical instanceof File) payload.append("physical19A", medical);
+
+    try {
+      const apiUrl =
+        process.env.NEXT_PUBLIC_API_URL ||
+        "https://health-express-backend.onrender.com";
+      const response = await fetch(`${apiUrl}/api/driver-application`, {
+        method: "POST",
+        body: payload,
+      });
+      const result: unknown = await response.json().catch(() => null);
+      const success =
+        response.ok &&
+        typeof result === "object" &&
+        result !== null &&
+        "success" in result &&
+        result.success === true;
+
+      if (!success) {
+        const errorMessage =
+          typeof result === "object" &&
+          result !== null &&
+          "message" in result &&
+          typeof result.message === "string"
+            ? result.message
+            : typeof result === "object" &&
+                result !== null &&
+                "error" in result &&
+                typeof result.error === "string"
+              ? result.error
+              : "Failed to submit application. Please try again.";
+        throw new Error(errorMessage);
+      }
+
+      setStatus("ok");
+      setMsg("Thank you for applying! Our team will review your application and contact you.");
+      form.reset();
+    } catch (error) {
+      setStatus("error");
+      setMsg(
+        error instanceof Error
+          ? error.message
+          : "Failed to submit application. Please check your connection and try again."
+      );
+    }
   };
 
   return (
@@ -408,7 +509,7 @@ export function DriverForm() {
         <Field label="Full Name" name="fullName" required autoComplete="name" />
         <Field
           label="Phone Number"
-          name="phone"
+          name="phoneNumber"
           type="tel"
           required
           autoComplete="tel"
@@ -430,7 +531,7 @@ export function DriverForm() {
         <Field label="Address" name="address" full autoComplete="street-address" />
         <Field label="City" name="city" autoComplete="address-level2" />
         <Field label="State" name="state" autoComplete="address-level1" />
-        <Field label="ZIP Code" name="zip" autoComplete="postal-code" />
+        <Field label="ZIP Code" name="zipCode" autoComplete="postal-code" />
         <Field label="Driver's License Number" name="licenseNumber" />
         <Field label="State of Issue" name="licenseState" />
         <Field label="Expiration Date" name="licenseExpiry" type="date" />
@@ -457,15 +558,15 @@ export function DriverForm() {
       </Fieldset>
 
       <Fieldset n={3} title="Driving Experience">
-        <Field label="Types of Vehicles Driven" name="vehicles" full />
+        <Field label="Types of Vehicles Driven" name="vehicleTypes" full />
         <Field
           label="Years of Experience"
-          name="years"
+          name="yearsExperience"
           type="number"
           min={0}
           max={60}
         />
-        <Field label="Special Certifications" name="certs" />
+        <Field label="Special Certifications" name="certifications" />
         <Field label="Accident 1 Date" name="accident1Date" type="date" />
         <Area label="Accident 1 Description" name="accident1Description" />
         <Field label="Accident 2 Date" name="accident2Date" type="date" />
@@ -475,18 +576,18 @@ export function DriverForm() {
       <Fieldset n={4} title="Education & Training">
         <Select
           label="High School Diploma/GED"
-          name="diploma"
+          name="highSchoolDiploma"
           options={YN}
           required
         />
         <Select
           label="Defensive Driving Course Completed"
-          name="defensive"
+          name="defensiveDriving"
           options={YN}
           required
         />
-        <Field label="If yes, date completed" name="defensiveDate" type="date" />
-        <Field label="Relevant Training or Certifications" name="training" />
+        <Field label="If yes, date completed" name="defensiveDrivingDate" type="date" />
+        <Field label="Relevant Training or Certifications" name="certificationsTraining" />
       </Fieldset>
 
       <Fieldset n={5} title="References (3 Professional References)">
@@ -505,25 +606,25 @@ export function DriverForm() {
       <Fieldset n={6} title="Legal & Compliance">
         <Select
           label="Consent for Background Check"
-          name="bgCheck"
+          name="backgroundCheckConsent"
           options={YN}
           required
         />
         <Select
           label="Drug and Alcohol Testing Consent"
-          name="drugTest"
+          name="drugTestConsent"
           options={YN}
           required
         />
         <Select
           label="Driving Record (DMV Abstract)"
-          name="dmvAbstract"
+          name="drivingRecord"
           options={ATT}
           required
         />
         <Select
           label="Medical Examination Report (19-A)"
-          name="medReport"
+          name="medicalReport"
           options={ATT}
           required
         />
@@ -533,23 +634,23 @@ export function DriverForm() {
           options={ATT}
           required
         />
-        <Select label="Felony Conviction?" name="felony" options={YN} required />
-        <Area label="If yes, explain" name="felonyExplain" />
+        <Select label="Felony Conviction?" name="felonyConviction" options={YN} required />
+        <Area label="If yes, explain" name="felonyExplanation" />
       </Fieldset>
 
       <Fieldset n={7} title="19-A Compliance Requirements">
-        <Field label="Physical Exam (19-A) – Date" name="physicalDate" type="date" />
-        <Field label="Vision Test (19-A) – Date" name="visionDate" type="date" />
-        <Field label="Road Test (19-A) – Date" name="roadDate" type="date" />
+        <Field label="Physical Exam (19-A) – Date" name="physicalExamDate" type="date" />
+        <Field label="Vision Test (19-A) – Date" name="visionTestDate" type="date" />
+        <Field label="Road Test (19-A) – Date" name="roadTestDate" type="date" />
         <Select
           label="Article 19-A Certification"
-          name="art19a"
+          name="article19ACertification"
           options={YN}
           required
         />
         <Select
           label="Pre-Service Training (19-A)"
-          name="preService"
+          name="preServiceTraining"
           options={["Completed", "Not Completed"]}
           required
         />
@@ -563,11 +664,11 @@ export function DriverForm() {
         />
         <Select
           label="Work Weekends/Holidays?"
-          name="weekends"
+          name="workWeekends"
           options={YN}
           required
         />
-        <Field label="Special Skills / Languages" name="skills" full />
+        <Field label="Special Skills / Languages" name="specialSkills" full />
       </Fieldset>
 
       <Fieldset n={9} title="Emergency Contact">
