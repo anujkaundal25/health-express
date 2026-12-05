@@ -16,7 +16,7 @@ export default function DriverPage() {
       <PageHero
         eyebrow="Careers"
         title={<>Apply as a <span className="gold">Driver</span></>}
-        text="Join a team that has served New York City since 2009. Fill in the application below — fields marked * are required."
+        text="Join a team that has served New York City since 2014. Fill in the application below — fields marked * are required."
         photo="ph-van1"
         crumbs={[{ label: "Apply as Driver", href: "/driverForm" }]}
         cta={false}
