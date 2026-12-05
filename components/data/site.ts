@@ -8,7 +8,7 @@ export const site = {
   title: "Health Express Ambulette – NYC Ambulette & Medical Transport",
   description:
     "Safe, reliable ambulette services NYC and medical transportation services NYC for doctor visits, hospital transfers and non-emergency travel. Medicaid accepted. Open 24/7.",
-  phone: "+1 (917)-514-3080",
+  phone: "1-917-514-3080",
   phoneHref: "tel:+19175143080",
   smsHref: "sms:+19175143080",
   whatsapp: "https://wa.me/19175143080",
@@ -292,7 +292,7 @@ export const services = ["private-medical-transportation", "medicaid-ambulette-s
 export const homeServiceText: Record<string, { title: string; text: string; photo: string; icon: IconName }> = {
   "private-medical-transportation": {
     title: "Private Medical Transportation",
-    text: "Expert Ambulette Services specializes in luxury private NYC ambulette service and professional ambulette transportation services, ensuring safe and reliable medical transport",
+    text: "Health Express Ambulette specializes in luxury private NYC ambulette service and professional ambulette transportation services, ensuring safe and reliable medical transport",
     photo: "ph-hero",
     icon: "van",
   },
@@ -403,7 +403,7 @@ export const faqs = [
   },
   {
     q: "How to start Ambulette service?",
-    a: "The process of getting a Non-emergency medical transportation ambulette service from Expert Ambulette Services: 1) Call us now or schedule a callback 2) Schedule a pickup for transportation 3) Driver will call you 15 minutes prior to your pickup. Contact us now for the most comfortable and reliable ambulette transportation service.",
+    a: "The process of getting a Non-emergency medical transportation ambulette service from Health Express Ambulette: 1) Call us now or schedule a callback 2) Schedule a pickup for transportation 3) Driver will call you 15 minutes prior to your pickup. Contact us now for the most comfortable and reliable ambulette transportation service.",
   },
 ];
 
