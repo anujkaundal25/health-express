@@ -5,6 +5,7 @@ import Header from "@/components/ui/header";
 import Loader from "@/components/ui/loader";
 import { PageEffects } from "@/components/shared/effects";
 import { site } from "@/components/data/site";
+import Script from "next/script";
 import "./globals.css";
 
 const oswald = Oswald({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-oswald", display: "swap" });
@@ -69,6 +70,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${oswald.variable} ${inter.variable}`}>
       <body>
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-59V29DZ3"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics-data-layer" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Loader />
         <PageEffects />
