@@ -7,9 +7,9 @@ import Steps from "@/components/home/steps";
 import { about, site } from "@/components/data/site";
 
 export const metadata: Metadata = {
-  title: "About Us | Health Express Ambulette – NYC Medical Transportation since 2014",
+  title: "About Us | Health Express Ambulette – NYC Medical Transportation since 2009",
   description:
-    "Health Express Ambulette Inc. has provided luxury ambulette and wheelchair medical transportation across NYC since 2014. Licensed by USDOT & NYSDOT, registered NY State Medicaid provider.",
+    "Health Express Ambulette Inc. has provided luxury ambulette and wheelchair medical transportation across NYC since 2009. Licensed by USDOT & NYSDOT, registered NY State Medicaid provider.",
   alternates: { canonical: "/about" },
 };
 

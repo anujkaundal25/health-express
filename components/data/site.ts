@@ -313,7 +313,7 @@ export const homeServiceText: Record<string, { title: string; text: string; phot
 export const fleetPoints = [
   {
     title: "Specialized Support Service",
-    text: "We’ve been offering private luxury wheelchair medical transportation services NYC since 2014 — ensuring professionalism, comfort, and care.",
+    text: "We’ve been offering private luxury wheelchair medical transportation services NYC since 2009 — ensuring professionalism, comfort, and care.",
   },
   {
     title: "State of Art Features",
@@ -420,7 +420,7 @@ export const footerServices = servicePages.map((s) => ({ label: s.title, href: `
 
 export const about = {
   intro:
-    "since 2014, Health Express Ambulette Inc. has specialized in luxury ambulette services, serving patients across New York City’s five boroughs with safe, comfortable and caring non-emergency medical transportation.",
+    "Since 2009, Health Express Ambulette Inc. has specialized in luxury ambulette services, serving patients across New York City’s five boroughs with safe, comfortable and caring non-emergency medical transportation.",
   mission:
     "Our mission is to get every client to their daily appointments safely, comfortably and on time — providing courteous, high-quality service and being considerate, responsible drivers on the road.",
   stats: [

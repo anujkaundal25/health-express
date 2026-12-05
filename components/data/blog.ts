@@ -70,7 +70,7 @@ const blog: BlogPost[] = [
 
     ### Ambulette Services We Provide in Brooklyn ###
 
-    Health Express Ambulette has been providing medical transportation in New York City since 2014. Our services include:
+    Health Express Ambulette has been providing medical transportation in New York City since 2009. Our services include:
     - **Ambulette services** – wheelchair-friendly rides to doctor visits, clinics and hospital transfers
     - **Wheelchair and handicapped transportation** – lift-equipped vans with secure wheelchair locks and air conditioning, door to door
     - **Two men assist over stairs** – two trained staff help patients up or down the stairs in buildings without an elevator
@@ -149,7 +149,7 @@ const blog: BlogPost[] = [
 
     ### Book a Safe Ambulette Ride in Brooklyn ###
 
-    Health Express Ambulette has helped New York families get to their medical appointments safely since 2014. Call us today to schedule a ride or ask about Medicaid transportation.
+    Health Express Ambulette has helped New York families get to their medical appointments safely since 2009. Call us today to schedule a ride or ask about Medicaid transportation.
 
     - **Phone / WhatsApp:** [917-514-3080](tel:+19175143080) · [Message us on WhatsApp](https://wa.me/19175143080)
     - **Email:** [info@healthexpressambulette.com](mailto:info@healthexpressambulette.com)
@@ -260,7 +260,7 @@ const blog: BlogPost[] = [
 
       ### How Health Express Ambulette Helps NYC Seniors ###
 
-      since 2014, Health Express Ambulette has provided non-emergency medical transportation for seniors and people with disabilities in New York City. We offer wheelchair-accessible vans, [two men assist over stairs](/services/two-men-assist-over-stairs) for walk-up buildings, [Medicaid rides](/services/medicaid-ambulette-service) for approved trips and [private medical transportation](/services/private-medical-transportation). Drivers call ahead before pickup, and we help riders from door to door.
+      Since 2009, Health Express Ambulette has provided non-emergency medical transportation for seniors and people with disabilities in New York City. We offer wheelchair-accessible vans, [two men assist over stairs](/services/two-men-assist-over-stairs) for walk-up buildings, [Medicaid rides](/services/medicaid-ambulette-service) for approved trips and [private medical transportation](/services/private-medical-transportation). Drivers call ahead before pickup, and we help riders from door to door.
 
       ### Frequently Asked Questions ###
 
