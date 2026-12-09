@@ -17,6 +17,7 @@ export function Footer() {
             <div className="social">
               <a href={site.social.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
               <a href={site.social.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="#">LinkedIn</a>
             </div>
           </div>
           <div>
