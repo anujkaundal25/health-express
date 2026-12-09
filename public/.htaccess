@@ -9,6 +9,50 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.healthexpressambulette\.com$ [NC]
 RewriteRule ^ https://healthexpressambulette.com%{REQUEST_URI} [R=301,L]
 
+# --- SEO redirects (DEV-05). Static export: Next.js redirects()/middleware do not run, so they live here.
+# Old camelCase URLs -> new lowercase-hyphenated URLs. [NC] also catches any casing, with or without "/".
+RewriteRule ^ambuletteservice/?$ /ambulette-service-brooklyn/ [NC,R=301,L]
+RewriteRule ^southbrooklyn/?$ /south-brooklyn-ambulette/ [NC,R=301,L]
+RewriteRule ^driverform/submitted/?$ /driver-application/ [NC,R=301,L]
+RewriteRule ^driverform/?$ /driver-application/ [NC,R=301,L]
+
+# Any uppercase variant of a known page -> its lowercase URL (one 301 hop).
+# Keep this list in sync with the routes in app/ (services and blog slugs included).
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^about/?$ /about/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/?$ /services/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^faq/?$ /faq/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^contact/?$ /contact/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^schedule/?$ /schedule/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^blog/?$ /blog/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^ambulette-service-brooklyn/?$ /ambulette-service-brooklyn/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^south-brooklyn-ambulette/?$ /south-brooklyn-ambulette/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^driver-application/?$ /driver-application/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/ambulette-services/?$ /services/ambulette-services/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/private-medical-transportation/?$ /services/private-medical-transportation/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/two-men-assist-over-stairs/?$ /services/two-men-assist-over-stairs/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/medicaid-ambulette-service/?$ /services/medicaid-ambulette-service/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/wheelchair-handicapped-transportation/?$ /services/wheelchair-handicapped-transportation/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^services/stretcher-services/?$ /services/stretcher-services/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^blog/ambulette-service-brooklyn-ny-guide/?$ /blog/ambulette-service-brooklyn-ny-guide/ [NC,R=301,L]
+RewriteCond %{REQUEST_URI} [A-Z]
+RewriteRule ^blog/transportation-for-seniors-to-medical-appointments/?$ /blog/transportation-for-seniors-to-medical-appointments/ [NC,R=301,L]
+
 # Remove index.html from URLs
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
 RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
@@ -39,9 +83,13 @@ RewriteRule ^(.+)/$ $1/index.html [L]
     ExpiresByType image/png "access plus 1 year"
     ExpiresByType image/jpeg "access plus 1 year"
     ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType text/plain "access plus 1 day"
 </IfModule>
 
 # Enable compression
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json image/svg+xml
 </IfModule>
+
+# Serve llms.txt / robots.txt as UTF-8 plain text
+AddType "text/plain; charset=utf-8" .txt

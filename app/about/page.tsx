@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "About Us | Health Express Ambulette – NYC Medical Transportation since 2009",
   description:
     "Health Express Ambulette Inc. has provided luxury ambulette and wheelchair medical transportation across NYC since 2009. Licensed by USDOT & NYSDOT, registered NY State Medicaid provider.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "/about/" },
 };
 
 export default function AboutPage() {
@@ -21,7 +21,7 @@ export default function AboutPage() {
         title={<>Health Express Ambulette <span className="gold">Inc.</span></>}
         text={about.intro}
         photo="ph-amb"
-        crumbs={[{ label: "About", href: "/about" }]}
+        crumbs={[{ label: "About", href: "/about/" }]}
       />
 
       <section style={{ paddingTop: 60, paddingBottom: 40 }}>

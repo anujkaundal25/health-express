@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Contact Us | Health Express Ambulette – (917) 514-3080",
   description:
     "Contact Health Express Ambulette at 155 Water Street, Brooklyn NY 11201. Call (917) 514-3080, WhatsApp or email info@healthexpressambulette.com. Open 24/7.",
-  alternates: { canonical: "/contact" },
+  alternates: { canonical: "/contact/" },
 };
 
 export default function ContactPage() {
@@ -26,7 +26,7 @@ export default function ContactPage() {
         title={<>Get in <span className="gold">Touch</span></>}
         text="Questions about a ride, Medicaid coverage or our services? Call, message or send us the form — our dispatch team is available 24/7."
         photo="ph-van2"
-        crumbs={[{ label: "Contact Us", href: "/contact" }]}
+        crumbs={[{ label: "Contact Us", href: "/contact/" }]}
       />
       <section style={{ paddingTop: 70 }}>
         <div className="wrap contact-grid">

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Blog | Health Express Ambulette",
   description:
     "Helpful guides and advice about ambulette services and non-emergency medical transportation in Brooklyn and NYC.",
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "/blog/" },
 };
 
 function getExcerpt(content: string) {
@@ -26,7 +26,7 @@ export default function BlogPage() {
         eyebrow="Health Express Blog"
         title={<>Helpful <span className="gold">guides</span></>}
         text="Read practical advice for patients and families arranging non-emergency medical transportation."
-        crumbs={[{ label: "Blog", href: "/blog" }]}
+        crumbs={[{ label: "Blog", href: "/blog/" }]}
         cta={false}
       />
       <section className="blog-list-section">
@@ -36,7 +36,7 @@ export default function BlogPage() {
               <article className="blog-card reveal" key={post.slug}>
                 <Link
                   className="blog-card-image"
-                  href={`/blog/${post.slug}`}
+                  href={`/blog/${post.slug}/`}
                   aria-label={`Read ${post.title}`}
                   style={{
                     backgroundImage: `linear-gradient(180deg, rgba(8, 17, 28, .08), rgba(8, 17, 28, .6)), url("${post.img}")`,
@@ -45,10 +45,10 @@ export default function BlogPage() {
                 <div className="blog-card-content">
                   <p className="blog-kicker">Patient &amp; family guide</p>
                   <h2>
-                    <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+                    <Link href={`/blog/${post.slug}/`}>{post.title}</Link>
                   </h2>
                   <p className="blog-excerpt">{getExcerpt(post.content)}</p>
-                  <Link className="blog-read-more" href={`/blog/${post.slug}`}>
+                  <Link className="blog-read-more" href={`/blog/${post.slug}/`}>
                     Read the article <span aria-hidden="true">→</span>
                   </Link>
                 </div>

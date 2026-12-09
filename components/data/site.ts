@@ -69,9 +69,9 @@ export const servicePages: ServicePage[] = [
     photo: "ph-hero",
     heroPhoto: "ph-slide1",
     image: "/images/home/fleet-hero.jpg",
-    metaTitle: "Ambulette Services NYC & Brooklyn | Health Express Ambulette",
+    metaTitle: "Ambulette Services in NYC | Health Express Ambulette",
     metaDescription:
-      "Wheelchair-accessible ambulette services in Brooklyn and NYC for doctor visits, clinic trips and hospital transfers. Medicaid accepted. Open 24/7 – call (917) 514-3080.",
+      "Wheelchair-accessible ambulette services in Brooklyn and across NYC. Medicaid accepted, two-man stair assist, 24/7 dispatch. Call 1-917-514-3080.",
     intro:
       "Health Express Ambulette provides safe, wheelchair-accessible rides for patients and their families, with a focus on passenger security, comfort and professional care on every trip.",
     sections: [
@@ -256,21 +256,22 @@ export const nav: NavItem[] = [
   { label: "Home", href: "/" },
   {
     label: "Services",
-    href: "/services",
-    children: servicePages.map((s) => ({ label: s.title, href: `/services/${s.slug}` })),
+    href: "/services/",
+    children: servicePages.map((s) => ({ label: s.title, href: `/services/${s.slug}/` })),
   },
   {
     label: "Location",
-    href: "/ambuletteService",
+    href: "/ambulette-service-brooklyn/",
     children: [
-      { label: "Ambulette Service Brooklyn NY", href: "/ambuletteService" },
-      { label: "South Brooklyn", href: "/southBrooklyn" },
+      { label: "Ambulette Service Brooklyn NY", href: "/ambulette-service-brooklyn/" },
+      { label: "South Brooklyn", href: "/south-brooklyn-ambulette/" },
     ],
   },
-  { label: "About", href: "/about" },
-  { label: "F.A.Q.", href: "/faq" },
-  { label: "Apply as Driver", href: "/driverForm" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "About", href: "/about/" },
+  { label: "F.A.Q.", href: "/faq/" },
+  { label: "Blog", href: "/blog/" },
+  { label: "Apply as Driver", href: "/driver-application/" },
+  { label: "Contact Us", href: "/contact/" },
 ];
 
 export const marquee = [
@@ -327,12 +328,13 @@ export const steps = [
   { title: "Driver calls you", text: "Your driver will call you 15 minutes prior to your pickup." },
 ];
 
+// Each photo shows something different, so each has its own alt text.
 export const fleetPhotos = [
-  "/images/home/ambulance-service.jpeg",
-  "/images/home/stairs-assist.jpg",
-  "/images/home/wheelchair-lift.jpg",
-  "/images/home/work1.webp",
-  "/images/home/work4.webp",
+  { src: "/images/home/ambulance-service.jpeg", alt: "Wheelchair rider on the hydraulic rear lift of an ambulette van with an attendant" },
+  { src: "/images/home/stairs-assist.jpg", alt: "Two Health Express crew members carrying a senior down brownstone stairs in a stair chair" },
+  { src: "/images/home/wheelchair-lift.jpg", alt: "Driver helping a senior woman in a wheelchair onto the van's wheelchair lift" },
+  { src: "/images/home/work1.webp", alt: "Health Express Ambulette van with side ramp outside a hospital entrance" },
+  { src: "/images/home/work4.webp", alt: "Driver pushing a wheelchair passenger up the rear ramp of a Health Express van" },
 ];
 
 export const bookingOptions = ["Livery", "Ambulette", "Wheelchair", "Stretcher", "2 Man Assist"];
@@ -416,7 +418,7 @@ export const moreFaqs = [
   { q: "Do your drivers speak other languages?", a: "Our drivers speak English, Spanish and Russian." },
 ];
 
-export const footerServices = servicePages.map((s) => ({ label: s.title, href: `/services/${s.slug}` }));
+export const footerServices = servicePages.map((s) => ({ label: s.title, href: `/services/${s.slug}/` }));
 
 export const about = {
   intro:
@@ -450,6 +452,22 @@ export const brooklynNeighborhoods = [
   "Sunset Park", "Flatbush", "Kensington", "Borough Park", "Canarsie", "Bergen Beach", "Flatlands", "Mill Basin",
   "Marine Park", "Brighton Beach", "Gerritsen Beach", "Sheepshead Bay", "Gravesend", "Midwood", "Bensonhurst",
   "Bath Beach", "Dyker Heights", "Fort Hamilton",
+];
+
+// South Brooklyn only, so this page does not compete with /ambulette-service-brooklyn/ (all of Brooklyn).
+export const southBrooklynNeighborhoods = [
+  "Sheepshead Bay", "Brighton Beach", "Coney Island", "Manhattan Beach", "Gravesend", "Bensonhurst", "Bath Beach",
+  "Bay Ridge", "Dyker Heights", "Fort Hamilton", "Midwood", "Marine Park", "Gerritsen Beach", "Mill Basin",
+  "Bergen Beach", "Flatlands", "Canarsie", "Borough Park",
+];
+
+// Credentials shown on the home page, every service page and the footer (stated on /about/).
+export const trustSignals = [
+  `Since ${site.since}`,
+  "USDOT & NYSDOT licensed",
+  "NY State Medicaid provider",
+  "CPR-trained drivers",
+  "HIPAA compliant",
 ];
 
 export const driverRequirements = [

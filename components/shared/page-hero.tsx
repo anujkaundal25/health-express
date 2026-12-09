@@ -14,6 +14,7 @@ export default function PageHero({
   backLink,
   crumbs,
   cta = true,
+  byline,
 }: {
   eyebrow: string;
   title: React.ReactNode;
@@ -23,6 +24,8 @@ export default function PageHero({
   backLink?: Crumb;
   crumbs: Crumb[];
   cta?: boolean;
+  /** Small line shown directly under the H1 (e.g. blog publish date and author). */
+  byline?: React.ReactNode;
 }) {
   const all = [{ label: "Home", href: "/" }, ...crumbs];
   const schema = {
@@ -54,11 +57,12 @@ export default function PageHero({
           )}
           <div className="eyebrow">{eyebrow}</div>
           <h1>{title}</h1>
+          {byline && <p className="blog-byline">{byline}</p>}
           {text && <p>{text}</p>}
           {cta && (
             <div className="hero-ctas">
               <a href={site.phoneHref} className="btn btn-gold">📞 Call {site.phone}</a>
-              <Link href="/schedule" className="btn btn-ghost">Schedule Online</Link>
+              <Link href="/schedule/" className="btn btn-ghost">Schedule Online</Link>
             </div>
           )}
         </div>

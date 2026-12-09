@@ -21,7 +21,7 @@ export function ServicesGrid({ title, exclude }: { title?: React.ReactNode; excl
               <div className="icon3d"><Icon name={s.icon} /></div>
               <h3>{s.title}</h3>
               <p>{s.short}</p>
-              <Link href={`/services/${s.slug}`} className="card-link">View service →</Link>
+              <Link href={`/services/${s.slug}/`} className="card-link">View service →</Link>
             </TiltCard>
           ))}
         </div>
@@ -46,7 +46,7 @@ export function CallBand() {
           </div>
           <div className="call-band-ctas">
             <a href={site.phoneHref} className="btn btn-dark">📞 {site.phone}</a>
-            <Link href="/schedule" className="btn btn-outline-dark">Schedule Online</Link>
+            <Link href="/schedule/" className="btn btn-outline-dark">Schedule Online</Link>
           </div>
         </div>
       </div>
@@ -87,13 +87,15 @@ export function AreaMap({ showMap = true }: { showMap?: boolean }) {
 }
 
 /** Neighborhood chips. */
-export function Neighborhoods({ list, title }: { list: string[]; title: React.ReactNode }) {
+const DEFAULT_AREA_INTRO = "We cover all Brooklyn ZIP codes. Our vans run daily routes, so you can call for a same-day pickup or request a callback.";
+
+export function Neighborhoods({ list, title, intro = DEFAULT_AREA_INTRO }: { list: string[]; title: React.ReactNode; intro?: string }) {
   return (
     <section style={{ paddingTop: 40 }}>
       <div className="wrap">
         <div className="sec-head reveal">
           <h2>{title}</h2>
-          <p>We cover all Brooklyn ZIP codes. Our vans run daily routes, so you can call for a same-day pickup or request a callback.</p>
+          <p>{intro}</p>
           <div className="divider" />
         </div>
         <ul className="chips reveal">

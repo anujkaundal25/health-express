@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { footerServices, site } from "@/components/data/site";
+import TrustBar from "@/components/shared/trust-bar";
 
 export function Footer() {
   return (
@@ -22,14 +23,14 @@ export function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/">Home</Link></li>
-              <li><Link href="/about">About</Link></li>
-              <li><Link href="/services">Services</Link></li>
-              <li><Link href="/ambuletteService">Ambulette Service Brooklyn</Link></li>
-              <li><Link href="/southBrooklyn">South Brooklyn</Link></li>
-              <li><Link href="/faq">F.A.Q</Link></li>
-              <li><Link href="/blog">Blogs</Link></li>
-              <li><Link href="/driverForm">Apply as Driver</Link></li>
-              <li><Link href="/contact">Contact Us</Link></li>
+              <li><Link href="/about/">About</Link></li>
+              <li><Link href="/services/">Services</Link></li>
+              <li><Link href="/ambulette-service-brooklyn/">Ambulette Service Brooklyn</Link></li>
+              <li><Link href="/south-brooklyn-ambulette/">South Brooklyn</Link></li>
+              <li><Link href="/faq/">F.A.Q</Link></li>
+              <li><Link href="/blog/">Blogs</Link></li>
+              <li><Link href="/driver-application/">Apply as Driver</Link></li>
+              <li><Link href="/contact/">Contact Us</Link></li>
             </ul>
           </div>
           <div>
@@ -46,6 +47,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
+        <TrustBar compact />
         <p className="tags">ambulette transportation, wheelchair assistance, private ride NYC, medicaid pickup, safe travel</p>
         <p className="copy">©{new Date().getFullYear()} {site.legalName} All Rights Reserved.</p>
       </div>

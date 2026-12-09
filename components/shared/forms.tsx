@@ -9,6 +9,7 @@ import type {
 } from "react";
 import { bookingOptions, contactLocations, site } from "@/components/data/site";
 import { submitWeb3Forms, type Web3FormsType } from "@/lib/web3forms";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "ok" | "error";
 
@@ -60,6 +61,12 @@ function useSubmit(
         }
       }
 
+      // Fire only after the provider confirmed success.
+      if (web3FormsType === "booking") {
+        trackEvent("generate_lead", { form_name: "schedule_ride", service_type: String(formData.get("service") ?? "") });
+      } else if (web3FormsType === "contact") {
+        trackEvent("generate_lead", { form_name: "contact" });
+      }
       setStatus("ok");
       setMsg(okMsg);
       form.reset();
@@ -490,6 +497,7 @@ export function DriverForm() {
         throw new Error(errorMessage);
       }
 
+      trackEvent("driver_application_submit");
       setStatus("ok");
       setMsg("Thank you for applying! Our team will review your application and contact you.");
       form.reset();

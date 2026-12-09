@@ -67,7 +67,7 @@ export default function PrivatePayTransportation() {
             </div>
             <div className="private-pay-cta reveal">
               <p>Ready to arrange a private ride?</p>
-              <Link href="/schedule" className="btn btn-gold">Request a Ride <span aria-hidden="true">→</span></Link>
+              <Link href="/schedule/" className="btn btn-gold">Request a Ride <span aria-hidden="true">→</span></Link>
             </div>
           </div>
         </div>

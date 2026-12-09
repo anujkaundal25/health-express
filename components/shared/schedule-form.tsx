@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { bookingOptions } from "@/components/data/site";
 import { submitWeb3Forms } from "@/lib/web3forms";
+import { trackEvent } from "@/lib/analytics";
 
 export default function ScheduleForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "ok" | "error">("idle");
@@ -16,6 +17,7 @@ export default function ScheduleForm() {
     setMsg("");
     try {
       await submitWeb3Forms("booking", data);
+      trackEvent("generate_lead", { form_name: "schedule_ride_quick", service_type: String(data.service ?? "") });
       setStatus("ok");
       setMsg("Thank you! Our team will call you shortly to confirm your ride.");
       form.reset();

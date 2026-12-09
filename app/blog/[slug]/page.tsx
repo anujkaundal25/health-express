@@ -2,12 +2,18 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import blog from "@/components/data/blog";
+import blog, { BLOG_AUTHOR } from "@/components/data/blog";
+import JsonLd from "@/components/shared/json-ld";
+import Link from "next/link";
+import { site } from "@/components/data/site";
 import PageHero from "@/components/shared/page-hero";
 import Image from "next/image";
 import Faq from "@/components/shared/faq";
 
 type Props = { params: Promise<{ slug: string }> };
+
+const formatDate = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 function getExcerpt(content: string) {
   const excerpt = content.replace(/[#*`]/g, "").replace(/\s+/g, " ").trim();
@@ -116,12 +122,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.metaTitle ?? `${post.title} | Health Express Ambulette`,
     description: post.metaDescription ?? getExcerpt(post.content),
     keywords: post.keywords,
-    alternates: { canonical: `/blog/${post.slug}` },
+    alternates: { canonical: `/blog/${post.slug}/` },
     openGraph: {
       type: "article",
       title: post.metaTitle ?? post.title,
       description: post.metaDescription ?? getExcerpt(post.content),
       images: [post.img],
+      publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt ?? post.publishedAt,
     },
   };
 }
@@ -131,17 +139,42 @@ export default async function BlogPostPage({ params }: Props) {
   const post = blog.find((item) => item.slug === slug);
   if (!post) notFound();
 
+  const url = `${site.url}/blog/${post.slug}/`;
+  const description = post.metaDescription ?? getExcerpt(post.content);
+  const blogPosting = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description,
+    datePublished: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
+    mainEntityOfPage: url,
+    url,
+    image: `${site.url}${post.img}`,
+    author: { "@type": "Organization", name: BLOG_AUTHOR, url: `${site.url}/` },
+    publisher: { "@id": `${site.url}/#business` },
+  };
+
   return (
     <>
+      <JsonLd data={blogPosting} />
       <PageHero
         eyebrow="Health Express Blog"
         title={post.title}
-        text={post.metaDescription ?? getExcerpt(post.content)}
+        text={description}
+        byline={
+          <>
+            Published <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
+            {post.updatedAt && post.updatedAt !== post.publishedAt && (
+              <> · Updated <time dateTime={post.updatedAt}>{formatDate(post.updatedAt)}</time></>
+            )}
+            {" "}· By <strong>{BLOG_AUTHOR}</strong>
+          </>
+        }
         featuredImage={{ src: post.img, alt: post.imgAlt ?? post.title }}
-        backLink={{ label: "All Blogs", href: "/blog" }}
         crumbs={[
-          { label: "Blog", href: "/blog" },
-          { label: post.title, href: `/blog/${post.slug}` },
+          { label: "Blog", href: "/blog/" },
+          { label: post.title, href: `/blog/${post.slug}/` },
         ]}
         cta={false}
       />
@@ -149,6 +182,14 @@ export default async function BlogPostPage({ params }: Props) {
         <article className="wrap blog-article">
           <div className="blog-article-body">
             <BlogContent content={post.content} slug={post.slug} />
+            <aside className="blog-next-steps">
+              <h2>Need a ride to an appointment?</h2>
+              <p>
+                Learn more about our <Link className="gold-link" href={post.relatedService.href}>{post.relatedService.label}</Link>,
+                or <Link className="gold-link" href="/schedule/">schedule a ride online</Link>. Same-day requests:
+                call <a href={site.phoneHref}>{site.phone}</a>, open 24/7.
+              </p>
+            </aside>
           </div>
         </article>
       </section>

@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/components/data/site";
+
+export const metadata: Metadata = {
+  title: "Page not found | Health Express Ambulette",
+  alternates: { canonical: null },
+};
 
 export default function NotFound() {
   return (

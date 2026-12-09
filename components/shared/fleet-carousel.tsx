@@ -22,7 +22,7 @@ export default function FleetCarousel() {
         <div className="carousel reveal">
           <div className="carousel-floor" />
           <div className="carousel-ring">
-            {fleetPhotos.map((src, i) => (
+            {fleetPhotos.map(({ src, alt }, i) => (
               <div
                 key={src}
                 className="carousel-item"
@@ -31,7 +31,7 @@ export default function FleetCarousel() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={src}
-                  alt="Health Express Ambulette wheelchair accessible van"
+                  alt={alt}
                   loading="lazy"
                   onError={(e) => {
                     if (!e.currentTarget.src.endsWith(FALLBACK)) e.currentTarget.src = FALLBACK;

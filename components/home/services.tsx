@@ -22,11 +22,11 @@ export default function Services() {
                 <div className="icon3d"><Icon name={content.icon} /></div>
                 <h3>{content.title}</h3>
                 <p>{content.text}</p>
-                <Link href={`/services/${service.slug}`} className="card-link">View service →</Link>
+                <Link href={`/services/${service.slug}/`} className="card-link">View service →</Link>
               </TiltCard>
             );
           })}
-          <div className="all-services-link reveal"><Link href="/services" className="btn btn-ghost">All 6 Services →</Link></div>
+          <div className="all-services-link reveal"><Link href="/services/" className="btn btn-ghost">All 6 Services →</Link></div>
         </div>
       </div>
     </section>

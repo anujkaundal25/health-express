@@ -25,7 +25,7 @@ export default function About() {
               <div><h3>{point.title}</h3><p>{point.text}</p></div>
             </div>
           ))}
-          <Link href="/about" className="btn btn-ghost reveal" style={{ marginTop: 10 }}>More About Us →</Link>
+          <Link href="/about/" className="btn btn-ghost reveal" style={{ marginTop: 10 }}>More About Us →</Link>
         </div>
       </div>
     </section>

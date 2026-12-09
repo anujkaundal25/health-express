@@ -11,16 +11,15 @@ import TransportServices from "@/components/home/transport-services";
 import WorkPartners from "@/components/home/work-partners";
 import Faq from "@/components/shared/faq";
 import FleetCarousel from "@/components/shared/fleet-carousel";
-import JsonLd, { faqSchema } from "@/components/shared/json-ld";
 import ScheduleForm from "@/components/shared/schedule-form";
-import { faqs } from "@/components/data/site";
+import TrustBar from "@/components/shared/trust-bar";
 import { AreaMap } from "@/components/shared/blocks";
 
 export default function HomePage() {
   return (
     <>
-      <JsonLd data={faqSchema(faqs)} />
       <Hero />
+      <TrustBar />
       <BookStrip />
       <Marquee />
       <Services />

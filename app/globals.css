@@ -736,3 +736,22 @@ footer .logo-img{width:130px;height:130px}
 .ph-van5{background-image:url(/images/fleet/van-5.jpg),url(/images/home/fleet-hero.jpg)}
 .ph-van6{background-image:url(/images/fleet/van-6.jpg),url(/images/home/wheelchair-lift.jpg)}
 .ph-van7{background-image:url(/images/fleet/van-7.jpg),url(/images/home/fleet-hero.jpg)}
+
+/* Trust bar (licensing & credentials) */
+.trust-bar{padding:22px 0;background:var(--blue-800);border-top:1px solid rgba(200,167,101,.22);border-bottom:1px solid rgba(200,167,101,.22)}
+.trust-bar ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;list-style:none;margin:0 auto}
+.trust-bar li{font-size:.86rem;font-weight:500;letter-spacing:.03em;color:var(--text)}
+.trust-bar li span{color:var(--gold);margin-right:4px}
+.trust-bar.compact{padding:0 0 34px;background:none;border:0}
+.trust-bar.compact ul{padding:0}
+.trust-bar.compact li{font-size:.8rem;color:var(--muted)}
+
+/* Blog post byline + end-of-post call to action */
+.blog-byline{font-size:.86rem;color:var(--muted);margin:-6px 0 18px}
+.blog-byline strong{color:var(--gold-light);font-weight:500}
+.blog-next-steps{margin-top:48px;padding:28px 30px;border:1px solid rgba(200,167,101,.35);border-radius:18px;background:linear-gradient(160deg,rgba(62,79,98,.38),rgba(16,28,42,.85))}
+.blog-next-steps h2{font-size:1.4rem;margin-bottom:10px}
+.blog-next-steps p{color:var(--muted)}
+
+/* "Also serving" cross-links between location pages */
+.also-serving{padding:0 0 60px;text-align:center;color:var(--muted)}

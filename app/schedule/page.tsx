@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Schedule an Ambulette Ride Online | Health Express Ambulette",
   description:
     "Schedule your ambulette, wheelchair, 2 man assist or livery ride online with Health Express Ambulette. Same-day requests: call (917) 514-3080.",
-  alternates: { canonical: "/schedule" },
+  alternates: { canonical: "/schedule/" },
 };
 
 export default function SchedulePage() {
@@ -19,7 +19,7 @@ export default function SchedulePage() {
         title={<>Schedule your ride with <span className="gold">Health Express Ambulette</span></>}
         text="We guarantee that our staff and service will give you the best transportation — for you, your parents or any family member."
         photo="ph-slide2"
-        crumbs={[{ label: "Schedule", href: "/schedule" }]}
+        crumbs={[{ label: "Schedule", href: "/schedule/" }]}
         cta={false}
       />
       <section style={{ paddingTop: 70 }}>

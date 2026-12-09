@@ -7,6 +7,7 @@ import { ScheduleFullForm } from "@/components/shared/forms";
 import { Icon } from "@/components/shared/icons";
 import JsonLd, { faqSchema } from "@/components/shared/json-ld";
 import PageHero from "@/components/shared/page-hero";
+import TrustBar from "@/components/shared/trust-bar";
 import { servicePages, site } from "@/components/data/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: s.metaTitle,
     description: s.metaDescription,
-    alternates: { canonical: `/services/${s.slug}` },
+    alternates: { canonical: `/services/${s.slug}/` },
     openGraph: { title: s.metaTitle, description: s.metaDescription, images: [s.image] },
   };
 }
@@ -40,7 +41,7 @@ export default async function ServicePage({ params }: Props) {
     description: s.intro,
     provider: { "@id": `${site.url}/#business` },
     areaServed: site.areasServed.map((a) => ({ "@type": "Place", name: a })),
-    url: `${site.url}/services/${s.slug}`,
+    url: `${site.url}/services/${s.slug}/`,
   };
 
   return (
@@ -54,8 +55,9 @@ export default async function ServicePage({ params }: Props) {
           : <span className="gold">{s.title}</span>}
         text={s.intro}
         photo={s.heroPhoto}
-        crumbs={[{ label: "Services", href: "/services" }, { label: s.title, href: `/services/${s.slug}` }]}
+        crumbs={[{ label: "Services", href: "/services/" }, { label: s.title, href: `/services/${s.slug}/` }]}
       />
+      <TrustBar />
 
       <section style={{ paddingTop: 70 }}>
         <div className="wrap svc-layout">
@@ -86,15 +88,15 @@ export default async function ServicePage({ params }: Props) {
                   {site.areasServed.map((a) => <li key={a}>{a}</li>)}
                 </ul>
                 <p style={{ marginTop: 14 }}>
-                  See our <Link className="gold-link" href="/ambuletteService">Brooklyn ambulette service</Link> and{" "}
-                  <Link className="gold-link" href="/southBrooklyn">South Brooklyn</Link> pages.
+                  See our <Link className="gold-link" href="/ambulette-service-brooklyn/">Brooklyn ambulette service</Link> and{" "}
+                  <Link className="gold-link" href="/south-brooklyn-ambulette/">South Brooklyn</Link> pages.
                 </p>
               </div>
             </div>
           </div>
           <aside className="svc-side">
             <div className="side-card reveal">
-              <h3>Book this Services</h3>
+              <h3>Book This Service</h3>
               <p>Same day request? Call <a href={site.phoneHref}>{site.phone}</a> — we’re open 24/7.</p>
               <ScheduleFullForm />
             </div>

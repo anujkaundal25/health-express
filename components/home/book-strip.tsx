@@ -11,13 +11,13 @@ export default function BookStrip() {
         <div>
           <h3>Location</h3>
           <div className="locs">
-            <Link href="/ambuletteService" className="pill">Brooklyn</Link>
-            <Link href="/southBrooklyn" className="pill">South Brooklyn</Link>
+            <Link href="/ambulette-service-brooklyn/" className="pill">Brooklyn</Link>
+            <Link href="/south-brooklyn-ambulette/" className="pill">South Brooklyn</Link>
             <span className="pill">Staten Island</span>
           </div>
         </div>
         <div>
-          <Link href="/schedule" className="btn btn-ghost">Make an Appointment</Link>
+          <Link href="/schedule/" className="btn btn-ghost">Make an Appointment</Link>
         </div>
       </div>
     </div>

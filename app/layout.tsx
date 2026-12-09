@@ -6,6 +6,8 @@ import Loader from "@/components/ui/loader";
 import { PageEffects } from "@/components/shared/effects";
 import { site } from "@/components/data/site";
 import Script from "next/script";
+import ContactTracking from "@/components/shared/contact-tracking";
+import { GA_MEASUREMENT_ID, GTM_ID } from "@/lib/analytics";
 import "./globals.css";
 
 const oswald = Oswald({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-oswald", display: "swap" });
@@ -40,7 +42,7 @@ const jsonLd = {
       "@type": "MedicalBusiness",
       "@id": `${site.url}/#business`,
       name: site.legalName,
-      url: site.url,
+      url: `${site.url}/`,
       logo: `${site.url}/images/logo-coin.png`,
       image: `${site.url}/images/home/fleet-hero.jpg`,
       telephone: "+19175143080",
@@ -70,16 +72,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${oswald.variable} ${inter.variable}`}>
       <body>
-        <Script
-          id="google-tag-manager"
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-59V29DZ3"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics-data-layer" strategy="afterInteractive">
+        {/* GA4 + GTM. The stub and config run first so page_view is always the first hit (fixes "(not set)" landing pages). */}
+        <Script id="ga4-init" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`}
+window.gtag = gtag;
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}');
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
         </Script>
+        <Script id="ga4" src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
+        <Script id="google-tag-manager" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} strategy="afterInteractive" />
+        <ContactTracking />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <Loader />
         <PageEffects />

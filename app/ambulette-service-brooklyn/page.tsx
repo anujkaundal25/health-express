@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { AreaMap, Neighborhoods, ServicesGrid, Split } from "@/components/shared/blocks";
 import Faq from "@/components/shared/faq";
 import JsonLd, { faqSchema } from "@/components/shared/json-ld";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title: "Ambulette Service Brooklyn NY | Health Express Ambulette",
   description:
     "Ambulette service in Brooklyn, NY: non-emergency medical transportation, two men assist over stairs, senior and hospital transportation. All Brooklyn ZIP codes. Open 24/7.",
-  alternates: { canonical: "/ambuletteService" },
+  alternates: { canonical: "/ambulette-service-brooklyn/" },
 };
 
 export default function BrooklynPage() {
@@ -22,7 +23,7 @@ export default function BrooklynPage() {
         title={<>Ambulette Service <span className="gold">Brooklyn NY</span></>}
         text="Our fleet is ready for your daily appointments. We provide a wheelchair when you need one, or send two staff members to carry you over the stairs."
         photo="ph-slide1"
-        crumbs={[{ label: "Ambulette Service Brooklyn NY", href: "/ambuletteService" }]}
+        crumbs={[{ label: "Ambulette Service Brooklyn NY", href: "/ambulette-service-brooklyn/" }]}
       />
       <Split eyebrow="NEMT Services" title={<>Non-Emergency Medical <span className="gold">Transportation</span></>} photo="ph-van1">
         <p>Book your ride in advance for any time of day. Our fleet includes wheelchair-accessible vehicles of all sizes, and we cover all of Brooklyn.</p>
@@ -40,6 +41,9 @@ export default function BrooklynPage() {
       </Split>
       <ScheduleForm />
       <Neighborhoods list={brooklynNeighborhoods} title={<>Brooklyn neighborhoods <span className="gold">we serve</span></>} />
+      <p className="also-serving wrap">
+        Also serving: <Link className="gold-link" href="/south-brooklyn-ambulette/">South Brooklyn Ambulette</Link> (Sheepshead Bay, Bay Ridge, Bensonhurst, Brighton Beach and more)
+      </p>
       <ServicesGrid />
       <Faq />
       <AreaMap showMap={false} />

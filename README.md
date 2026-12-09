@@ -16,17 +16,25 @@ npm run build && npm start
 | URL | Page |
 |---|---|
 | `/` | Home (3D hero) |
-| `/about` | About Us |
-| `/services` | All services |
-| `/services/ambulette-services` · `/private-medical-transportation` · `/two-men-assist-over-stairs` · `/medicaid-ambulette-service` · `/wheelchair-handicapped-transportation` | Service pages |
-| `/ambuletteService` | Ambulette Service Brooklyn NY |
-| `/southBrooklyn` | South Brooklyn |
-| `/faq` | F.A.Q. |
-| `/contact` | Contact Us |
-| `/schedule` | Schedule a ride (full form) |
-| `/driverForm` | Apply as Driver |
+| `/about/` | About Us |
+| `/services/` | All services |
+| `/services/ambulette-services/` · `/private-medical-transportation/` · `/two-men-assist-over-stairs/` · `/medicaid-ambulette-service/` · `/wheelchair-handicapped-transportation/` · `/stretcher-services/` | Service pages |
+| `/ambulette-service-brooklyn/` | Ambulette Service Brooklyn NY |
+| `/south-brooklyn-ambulette/` | South Brooklyn |
+| `/faq/` | F.A.Q. |
+| `/contact/` | Contact Us |
+| `/schedule/` | Schedule a ride (full form) |
+| `/blog/` | Blog (posts in `components/data/blog.ts`) |
+| `/driver-application/` | Apply as Driver (not in the sitemap on purpose) |
 
-These URLs are the same as on the current site, so Google rankings carry over. Short links `/brooklyn`, `/south-brooklyn`, `/book` and `/apply-as-driver` redirect to them.
+All URLs are lowercase and end in `/` (`trailingSlash: true`). Always link with the trailing slash so links match the canonicals and the sitemap.
+
+The old camelCase URLs `/ambuletteService`, `/southBrooklyn` and `/driverForm` return a 301 to the new URLs. The site is a static export, so these redirects are in `public/.htaccess`, not in `next.config.mjs`. When you add a page or blog post, also add it to the uppercase-to-lowercase list in `.htaccess`.
+
+## SEO and analytics notes
+- **Blog posts:** set `publishedAt`, and bump `updatedAt` whenever you change a post. Both feed the visible byline, the BlogPosting schema and the sitemap `lastmod`.
+- **GA4 (`G-HL92NE9D8K`):** loaded in `app/layout.tsx`. Events: `phone_call_click`, `whatsapp_click`, `sms_click` (any matching link, `components/shared/contact-tracking.tsx`); `generate_lead` (booking and contact forms, after a successful submit); `driver_application_submit`.
+- **llms.txt:** `public/llms.txt`. Update it when services or URLs change.
 
 ## Where things are
 | What | File |
@@ -40,7 +48,8 @@ These URLs are the same as on the current site, so Google rankings carry over. S
 | Rotating 3D fleet photo ring | `components/FleetCarousel.tsx` |
 | Forms (schedule, contact, driver application) | `components/Forms.tsx`, `components/ScheduleForm.tsx` |
 | Form APIs | `app/api/book`, `app/api/contact`, `app/api/driver` |
-| Inner-page 3D banner + breadcrumbs | `components/PageHero.tsx` |
+| Inner-page 3D banner + breadcrumbs (visible trail + BreadcrumbList) | `components/shared/page-hero.tsx` |
+| Trust bar (licences & credentials) | `components/shared/trust-bar.tsx` |
 | Shared sections (services grid, call band, map, neighborhoods) | `components/Blocks.tsx` |
 | sitemap.xml / robots.txt | `app/sitemap.ts`, `app/robots.ts` |
 

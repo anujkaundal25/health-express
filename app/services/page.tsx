@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Ambulette & Medical Transportation Services NYC | Health Express Ambulette",
   description:
     "Ambulette services, private medical transportation, two men assist over stairs, Medicaid ambulette, wheelchair and stretcher transportation across NYC. Open 24/7.",
-  alternates: { canonical: "/services" },
+  alternates: { canonical: "/services/" },
 };
 
 export default function ServicesPage() {
@@ -19,7 +19,7 @@ export default function ServicesPage() {
         title={<>Ambulette Services that you can <span className="gold">depend on</span></>}
         text="We take pride in our medical transportation Ambulette services NYC — wheelchair-accessible, Medicaid accepted, and open 24/7."
         photo="ph-slide1"
-        crumbs={[{ label: "Services", href: "/services" }]}
+        crumbs={[{ label: "Services", href: "/services/" }]}
       />
       <ServicesGrid title={<>Choose the ride <span className="gold">you need</span></>} />
       <TransportServices />

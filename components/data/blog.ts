@@ -1,6 +1,11 @@
-type BlogPost = {
+export type BlogPost = {
   id: number;
   slug: string;
+  /** ISO 8601 dates. Bump updatedAt whenever the post content changes. */
+  publishedAt: string;
+  updatedAt?: string;
+  /** Service page linked from the end-of-post call to action. */
+  relatedService: { label: string; href: string };
   img: string;
   imgAlt?: string;
   title: string;
@@ -14,6 +19,9 @@ const blog: BlogPost[] = [
   {
     id: 1,
     slug: "ambulette-service-brooklyn-ny-guide",
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-12-05",
+    relatedService: { label: "Ambulette Services", href: "/services/ambulette-services/" },
     img: "/blog/blog1.webp",
     title:
       "Ambulette Service in Brooklyn, NY: A Complete Guide for Patients and Families",
@@ -104,7 +112,7 @@ const blog: BlogPost[] = [
 
     ### How to Book an Ambulette in Brooklyn ###
 
-    1. **Call or book online.** Phone [917-514-3080](tel:+19175143080) or use our [online booking form](/schedule).
+    1. **Call or book online.** Phone [917-514-3080](tel:+19175143080) or use our [online booking form](/schedule/).
     2. **Share pickup, time and needs.** Provide the pickup address, appointment time, destination, wheelchair or stair needs, and whether Medicaid applies.
     3. **Driver calls before pickup.** Your driver calls ahead so you are ready on time.
     4. **Door-to-door ride and return.** We take you to your appointment and bring you home.
@@ -155,13 +163,16 @@ const blog: BlogPost[] = [
     - **Email:** [info@healthexpressambulette.com](mailto:info@healthexpressambulette.com)
     - **Address:** 155 Water Street, Brooklyn, NY 11201
 
-    Ready to book? [Schedule a ride](/schedule) or call [917-514-3080](tel:+19175143080).
+    Ready to book? [Schedule a ride](/schedule/) or call [917-514-3080](tel:+19175143080).
 
     `,
   },
   {
     id: 2,
     slug: "transportation-for-seniors-to-medical-appointments",
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-12-05",
+    relatedService: { label: "Private Medical Transportation", href: "/services/private-medical-transportation/" },
     img: "/blog/blog2.webp",
     imgAlt:
       "Senior couple arriving at a medical clinic with help from a transportation driver in NYC",
@@ -193,7 +204,7 @@ const blog: BlogPost[] = [
 
       ### Transportation Options for Seniors in NYC ###
 
-      Compare the main options for a medical trip. Learn more about our [ambulette service in Brooklyn](/ambuletteService) and read our [ambulette service guide](/blog/ambulette-service-brooklyn-ny-guide).
+      Compare the main options for a medical trip. Learn more about our [ambulette service in Brooklyn](/ambulette-service-brooklyn/) and read our [ambulette service guide](/blog/ambulette-service-brooklyn-ny-guide/).
 
       |  | Ambulette | Paratransit | Rideshare / Taxi |
       | --- | --- | --- | --- |
@@ -215,7 +226,7 @@ const blog: BlogPost[] = [
       - For an ambulette, a doctor, nurse practitioner or physician assistant must confirm the need for that level of transport.
       - Once MAS approves the trip, an enrolled provider – such as Health Express Ambulette – can complete it.
 
-      Learn more from the [New York State Department of Health](https://www.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm) or [Medical Answering Services](https://www.medanswering.com/). You can also read about our [Medicaid ambulette service](/services/medicaid-ambulette-service).
+      Learn more from the [New York State Department of Health](https://www.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm) or [Medical Answering Services](https://www.medanswering.com/). You can also read about our [Medicaid ambulette service](/services/medicaid-ambulette-service/).
 
       ### Does Medicare Cover Rides to Doctor Appointments? ###
 
@@ -223,7 +234,7 @@ const blog: BlogPost[] = [
 
       Some Medicare Advantage plans include a transportation benefit, and seniors who qualify for both Medicare and Medicaid may be able to use Medicaid transportation. Check your plan documents or call your plan to confirm what is covered.
 
-      If no coverage applies, [private medical transportation](/services/private-medical-transportation) is still an option for families who want a safe, scheduled, door-to-door ride.
+      If no coverage applies, [private medical transportation](/services/private-medical-transportation/) is still an option for families who want a safe, scheduled, door-to-door ride.
 
       ### How Families Can Plan Rides ###
 
@@ -256,11 +267,11 @@ const blog: BlogPost[] = [
       | Do you accept Medicaid? | Approved Medicaid trips can remove the cost for eligible members. |
       | How do you handle return rides? | Avoids long waits after the appointment. |
 
-      Ask about [wheelchair transportation](/services/wheelchair-handicapped-transportation), [two men assist](/services/two-men-assist-over-stairs), and [private medical transportation](/services/private-medical-transportation) when comparing providers.
+      Ask about [wheelchair transportation](/services/wheelchair-handicapped-transportation/), [two men assist](/services/two-men-assist-over-stairs/), and [private medical transportation](/services/private-medical-transportation/) when comparing providers.
 
       ### How Health Express Ambulette Helps NYC Seniors ###
 
-      Since 2009, Health Express Ambulette has provided non-emergency medical transportation for seniors and people with disabilities in New York City. We offer wheelchair-accessible vans, [two men assist over stairs](/services/two-men-assist-over-stairs) for walk-up buildings, [Medicaid rides](/services/medicaid-ambulette-service) for approved trips and [private medical transportation](/services/private-medical-transportation). Drivers call ahead before pickup, and we help riders from door to door.
+      Since 2009, Health Express Ambulette has provided non-emergency medical transportation for seniors and people with disabilities in New York City. We offer wheelchair-accessible vans, [two men assist over stairs](/services/two-men-assist-over-stairs/) for walk-up buildings, [Medicaid rides](/services/medicaid-ambulette-service/) for approved trips and [private medical transportation](/services/private-medical-transportation/). Drivers call ahead before pickup, and we help riders from door to door.
 
       ### Frequently Asked Questions ###
 
@@ -292,9 +303,11 @@ const blog: BlogPost[] = [
       - **Email:** [info@healthexpressambulette.com](mailto:info@healthexpressambulette.com)
       - **Address:** 155 Water Street, Brooklyn, NY 11201
 
-      Ready to book? [Book a ride](/schedule) or call [917-514-3080](tel:+19175143080).
+      Ready to book? [Book a ride](/schedule/) or call [917-514-3080](tel:+19175143080).
     `,
   },
 ];
+
+export const BLOG_AUTHOR = "Health Express Ambulette Team";
 
 export default blog;

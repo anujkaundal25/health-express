@@ -25,8 +25,12 @@ export default function Header() {
     setSub(null);
   }, [pathname]);
 
+  // usePathname() may or may not carry the trailing slash; compare without it.
+  const strip = (p: string) => (p.length > 1 ? p.replace(/\/$/, "") : p);
+  const current = strip(pathname);
+  const same = (href: string) => current === strip(href);
   const isActive = (href: string, children?: { href: string }[]) =>
-    href === "/" ? pathname === "/" : pathname.startsWith(href) || !!children?.some((c) => pathname === c.href);
+    href === "/" ? current === "/" : current.startsWith(strip(href)) || !!children?.some((c) => same(c.href));
 
   return (
     <header id="top" className={scrolled || pathname !== "/" ? "scrolled" : ""}>
@@ -64,7 +68,7 @@ export default function Header() {
                     <ul className="sub-menu">
                       {item.children.map((c) => (
                         <li key={c.href}>
-                          <Link href={c.href} className={pathname === c.href ? "active" : ""}>
+                          <Link href={c.href} className={same(c.href) ? "active" : ""}>
                             {c.label}
                           </Link>
                         </li>
@@ -75,7 +79,7 @@ export default function Header() {
               </li>
             ))}
             <li className="nav-cta">
-              <Link href="/schedule" className="btn btn-gold">Book Now</Link>
+              <Link href="/schedule/" className="btn btn-gold">Book Now</Link>
             </li>
           </ul>
         </nav>
