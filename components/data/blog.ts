@@ -306,6 +306,177 @@ const blog: BlogPost[] = [
       Ready to book? [Book a ride](/schedule/) or call [917-514-3080](tel:+19175143080).
     `,
   },
+  {
+    id: 3,
+    slug: "non-emergency-medical-transportation-nyc",
+    publishedAt: "2026-12-10",
+    relatedService: { label: "Medicaid Ambulette Service", href: "/services/medicaid-ambulette-service/" },
+    img: "/blog/blog3.webp",
+    imgAlt:
+      "Smiling senior woman on a stretcher holding hands with a Health Express crew member inside a medical transport van",
+    title:
+      "Non-Emergency Medical Transportation in NYC: A 2026 Guide for Patients and Families",
+    metaTitle: "Non-Emergency Medical Transportation NYC: 2026 Guide",
+    metaDescription:
+      "How non-emergency medical transportation works in NYC: who qualifies, ambulette vs stretcher rides, Medicaid coverage through MAS, and how to book.",
+    keywords: [
+      "non-emergency medical transportation NYC",
+      "NEMT New York City",
+      "Medicaid transportation NYC",
+      "medical answering services MAS",
+      "ambulette NYC",
+      "stretcher transportation NYC",
+      "wheelchair transportation NYC",
+    ],
+    content: `
+      Getting to a dialysis session, a chemo appointment or a hospital discharge should not depend on whether a family member can take the day off. Non-emergency medical transportation in NYC gives patients who cannot safely use a taxi, subway or bus a trained driver, an accessible vehicle and door-to-door help.
+
+      Health Express Ambulette has driven New Yorkers to medical appointments since 2009, from our base at 155 Water Street in Brooklyn. This guide explains how non-emergency medical transportation (NEMT) works in New York City, who qualifies, what Medicaid covers, and how to book a ride without stress.
+
+      **Quick answer:** Non-emergency medical transportation (NEMT) in NYC is pre-scheduled, door-to-door transport to medical care for people who are not in a medical emergency but cannot travel safely on their own. Options include ambulette (wheelchair van), stretcher and livery service. NYS Medicaid covers prior-authorized trips at no cost to the member, booked through Medical Answering Services (MAS) at [844-666-6270](tel:+18446666270). Private-pay rides can be booked directly with a provider such as Health Express Ambulette, 24/7, at [917-514-3080](tel:+19175143080).
+
+      ### What Is Non-Emergency Medical Transportation? ###
+
+      NEMT is transportation to and from medical care when the trip is planned, not urgent. The patient is stable, but a health condition, a disability or age makes ordinary travel unsafe or impossible.
+
+      *It is not an ambulance.* If someone has chest pain, trouble breathing, signs of a stroke or a serious injury, call 911. NEMT is for the appointments you can see coming: weekly dialysis, a cardiology follow-up, physical therapy or the ride home after a hospital stay.
+
+      ### Who Needs Non-Emergency Medical Transportation in NYC? ###
+
+      ![Two Health Express crew members carry a senior down a Brooklyn brownstone stoop in a stair chair](/images/home/stairs-assist.jpg)
+
+      In our experience, most riders fall into one of these groups:
+
+      - **Seniors** who can no longer drive or manage subway stairs and transfers
+      - **Wheelchair users** who need a lift or ramp and proper wheelchair securement
+      - **Patients after surgery or a hospital stay** who are weak, sore or on new medication
+      - **People with chronic conditions** who travel often, such as dialysis and chemotherapy patients
+      - **Bed-bound or low-mobility patients** who must travel lying down on a stretcher
+      - **Residents of walk-up buildings** who need help getting down the stairs before the ride even starts
+
+      New York adds its own challenges: brownstone stoops, fifth-floor walk-ups, double-parked streets and hospital entrances with no curb space. Walk-up building? Our [two-person crew handles the stairs](/services/two-men-assist-over-stairs/).
+
+      ### Types of Non-Emergency Medical Transportation ###
+
+      | Service | Best for | What to expect |
+      | --- | --- | --- |
+      | [Ambulette (wheelchair van)](/services/ambulette-services/) | Wheelchair users and riders who cannot climb into a car | Hydraulic lift or ramp, wheelchair locked in place, driver assists door to door |
+      | [Wheelchair transportation](/services/wheelchair-handicapped-transportation/) | Riders who use their own wheelchair daily | Same accessible van; you stay in your chair for the whole trip |
+      | [Stretcher transportation](/services/stretcher-services/) | Bed-bound patients who must lie flat but need no medical monitoring | Stretcher-equipped vehicle and a two-person crew |
+      | [Two-person stair assist](/services/two-men-assist-over-stairs/) | Walk-ups and homes without an elevator | Two crew members carry the rider safely in a stair chair |
+      | Livery | Riders who can walk with little help | A standard vehicle with a driver who knows medical pickups |
+      | [Private medical transportation](/services/private-medical-transportation/) | Patients paying privately or wanting extra comfort | Booked directly, with flexible scheduling |
+
+      **Tip:** If you are unsure which level is right, tell the dispatcher how the patient moves today, not how they moved last year. Honest details keep everyone safe.
+
+      ### Does Medicaid Cover Non-Emergency Medical Transportation in NYC? ###
+
+      Yes. New York State Medicaid covers transportation to and from Medicaid-covered medical services when the trip is prior-authorized. Covered trips cost the member nothing.
+
+      Here is how it works in New York City:
+
+      1. **The broker is MAS.** The New York State Department of Health contracts with Medical Answering Services (MAS) to schedule Medicaid trips. Members in NYC call [844-666-6270](tel:+18446666270) or book online at [medanswering.com](https://www.medanswering.com/).
+      2. **Book early.** For routine appointments, MAS asks for 72 hours' notice. Urgent trips, such as hospital discharges, sick visits and dialysis, can often be arranged the same day.
+      3. **Your doctor confirms the level of service.** When a member needs a taxi, ambulette or non-emergency ambulance, MAS works with the healthcare provider to document that need.
+      4. **Recurring care uses standing orders.** For regular treatment like dialysis, the medical facility sets up a standing order so you do not book every trip yourself.
+      5. **MAS assigns an enrolled provider.** Health Express Ambulette is a New York State Medicaid provider and works with MAS, so Medicaid members can ride with us.
+
+      Have these details ready when you call MAS: full name, date of birth, Medicaid ID number, pickup address with ZIP code, phone number, the provider's name and address, and the appointment date and time. Learn more on our [Medicaid ambulette service](/services/medicaid-ambulette-service/) page or from the [New York State Department of Health](https://www.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm).
+
+      Not on Medicaid? You can book [private medical transportation](/services/private-medical-transportation/) directly with us. Call for a quote before your trip.
+
+      ### How to Book Non-Emergency Medical Transportation with Health Express ###
+
+      ![A Health Express driver helps a smiling senior in a wheelchair onto the van's hydraulic lift](/images/home/wheelchair-lift.jpg)
+
+      1. **Call or request a callback.** Our phone line, [917-514-3080](tel:+19175143080), is open 24 hours a day, 7 days a week.
+      2. **Schedule your pickup.** Choose a date and time [online](/schedule/) or by phone. Same-day requests are handled by phone.
+      3. **Get a heads-up call.** Your driver calls about 15 minutes before pickup, so nobody waits outside in the cold.
+      4. **Door-to-door help.** The driver helps the rider from the door, into the vehicle and into the clinic, then back home after the visit.
+
+      We also arrange recurring rides for dialysis, chemotherapy, nursing homes, and adult and children's day care programs.
+
+      ### What Makes a Safe NEMT Provider? A Checklist for Families ###
+
+      ![Inside a wheelchair-accessible van: a wheelchair locked to the floor with four-point straps](/images/home/van-interior.jpg)
+
+      Before you trust anyone with a parent or patient, check these points:
+
+      - **Licensing:** the company holds USDOT and NYSDOT licenses
+      - **Medicaid enrollment:** it is a New York State Medicaid provider, if you plan to use Medicaid
+      - **Trained drivers:** drivers are CPR-trained and know how to transfer a patient safely
+      - **Privacy:** the company follows HIPAA rules with medical information
+      - **Right equipment:** high-top vans, wheelchair lifts, hydraulic rear lifts and secure wheelchair locks
+      - **Comfort:** heating and A/C in the front and back, and a smooth suspension for sore or fragile riders
+      - **Availability:** someone answers the phone at 6 a.m. and 11 p.m.
+      - **Track record:** years of service and partners you recognize
+
+      Health Express ticks every box: licensed since 2009, CPR-trained drivers, a 24/7 phone line, and partners including MAS, Ride Health, Sentry and MTM.
+
+      ### Tips from Our Drivers for a Smoother Ride ###
+
+      After years of NYC pickups, our crews see the same small problems again and again. A little preparation solves most of them:
+
+      - **Mention stairs and elevators when you book.** A walk-up needs a two-person crew, and telling us in advance avoids delays.
+      - **Keep medications, ID and insurance cards in one bag.** Add the clinic's address and phone number.
+      - **Plan the return trip.** Ask the clinic roughly how long the visit will take and share it with dispatch.
+      - **Bring a light blanket in winter.** Hospital lobbies and curbs get cold while you wait for paperwork.
+      - **Tell us about oxygen, walkers or mobility aids.** We will make sure there is room and the right setup.
+      - **Keep your phone on and charged.** The driver's 15-minute call only helps if someone answers.
+
+      ### Common Places We Take Riders ###
+
+      ![Health Express Ambulette van with a stretcher set up inside for a two-person crew](/images/stretcher.webp)
+
+      - Dialysis centers for regular treatment
+      - Chemotherapy and infusion centers
+      - Hospital discharges and transfers between facilities
+      - Doctor's visits and specialist follow-ups
+      - Lab tests and imaging appointments
+      - Nursing homes and rehab centers
+      - Adult and children's day care programs
+
+      Stretcher rides come with a two-person crew, door to door, and our CPR-trained crew members stay with riders for the whole trip.
+
+      ### Frequently Asked Questions ###
+
+      **How far in advance should I book non-emergency medical transportation in NYC?**
+
+      For Medicaid trips, MAS asks for 72 hours' notice for routine appointments. For private rides with Health Express, book as early as you can. Our 24/7 phone line also handles same-day requests when a vehicle is available.
+
+      **Is an ambulette the same as an ambulance?**
+
+      No. An ambulette is a wheelchair-accessible van for stable patients. An ambulance carries patients who need medical care on the way. In an emergency, call 911.
+
+      **Can a family member ride along?**
+
+      In most cases, yes. Let us know when you book so we can plan seating.
+
+      **Can I stay in my own wheelchair?**
+
+      Yes. Our vans have lifts or ramps and secure locks, so you ride in your own chair.
+
+      **Do you help patients who live in walk-up buildings?**
+
+      Yes. Our two-person stair assist team carries riders up and down stairs in a stair chair.
+
+      **What if my appointment runs late?**
+
+      Call dispatch when the visit ends. Our team is available around the clock.
+
+      ### Book Non-Emergency Medical Transportation in NYC Today ###
+
+      Whether it is a weekly dialysis run or a single ride home from the hospital, you deserve a driver who shows up on time and treats your family with care. Health Express Ambulette has provided non-emergency medical transportation in NYC since 2009, with licensed vehicles, CPR-trained drivers and a phone line that never closes.
+
+      - **Phone / WhatsApp:** [917-514-3080](tel:+19175143080) · [Message us on WhatsApp](https://wa.me/19175143080)
+      - **Email:** [info@healthexpressambulette.com](mailto:info@healthexpressambulette.com)
+      - **Address:** 155 Water Street, Brooklyn, NY 11201
+
+      Ready to book? [Schedule your ride online](/schedule/) or call [917-514-3080](tel:+19175143080).
+
+      *This article is for general information and does not replace medical advice. Medicaid rules can change; confirm current details with MAS or the New York State Department of Health.*
+    `,
+  },
 ];
 
 export const BLOG_AUTHOR = "Health Express Ambulette Team";
