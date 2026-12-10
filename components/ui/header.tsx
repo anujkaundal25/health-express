@@ -36,7 +36,7 @@ export default function Header() {
     <header id="top" className={scrolled || pathname !== "/" ? "scrolled" : ""}>
       <div className="wrap nav">
         <Link href="/" className="brand" aria-label={`${site.name} – home`}>
-          <Image className="logo-img" src="/images/logo-coin.png" alt="Health Express Ambulette logo" width={64} height={64} priority />
+          <Image className="logo-img" src="/images/logo-badge.png" alt="Health Express Ambulette logo" width={88} height={88} priority />
           <span>
             Health Express<small>AMBULETTE</small>
           </span>

@@ -17,11 +17,11 @@ h1,h2{text-transform:uppercase;font-weight:600}
 /* NAV */
 header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.4s}
 header.scrolled{background:rgba(8,17,28,.85);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(200,167,101,.25)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:100px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.05rem;line-height:1.1}
 .brand-mark{width:44px;height:44px;border-radius:12px;background:var(--gold-grad);display:grid;place-items:center;box-shadow:0 6px 24px rgba(200,167,101,.45);transform:perspective(200px) rotateY(-12deg)}
 .brand-mark svg{width:24px;height:24px}
-.logo-img{width:64px;height:64px;border-radius:50%;padding:3px;background:radial-gradient(circle at 35% 30%,#55606d,#151c25 72%);border:2px solid #c9a55c;box-shadow:0 0 0 3px rgba(8,17,28,.8),0 8px 24px rgba(0,0,0,.5);filter:drop-shadow(0 4px 14px rgba(200,167,101,.45));transition:.4s}
+.logo-img{width:100px;height:100px;border-radius:0;padding:3px;background:radial-gradient(circle at 35% 30%,#55606d,#151c25 72%);border:2px solid #c9a55c;box-shadow:0 0 0 3px rgba(8,17,28,.8),0 8px 24px rgba(0,0,0,.5);filter:drop-shadow(0 4px 14px rgba(200,167,101,.45));transition:.4s}
 .brand:hover .logo-img{transform:perspective(300px) rotateY(18deg) scale(1.06)}
 footer .logo-img{width:130px;height:130px}
 .brand small{display:block;font-family:var(--font-inter);font-weight:500;font-size:.68rem;letter-spacing:.25em;color:var(--gold-light)}
@@ -245,7 +245,7 @@ footer li a:hover{color:var(--gold-light)}
 /* LOADER */
 #loader{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at 50% 45%,#223245,#08111c 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .9s ease,visibility .9s}
 #loader.done{opacity:0;visibility:hidden}
-#loader img{width:150px;height:150px;border-radius:50%;padding:5px;background:radial-gradient(circle at 35% 30%,#55606d,#151c25 72%);border:2px solid #c9a55c;box-shadow:0 0 60px rgba(200,167,101,.35);animation:coin 2.4s ease-in-out infinite}
+#loader img{width:150px;height:150px;border-radius:0;padding:5px;background:radial-gradient(circle at 35% 30%,#55606d,#151c25 72%);border:2px solid #c9a55c;box-shadow:0 0 60px rgba(200,167,101,.35);animation:coin 2.4s ease-in-out infinite}
 @keyframes coin{0%,100%{transform:perspective(600px) rotateY(-25deg)}50%{transform:perspective(600px) rotateY(25deg)}}
 #loader svg{width:260px;height:50px}
 #loader polyline{stroke-dasharray:700;stroke-dashoffset:700;animation:draw 1.6s ease forwards infinite}
@@ -694,9 +694,9 @@ h1,h2{letter-spacing:.02em}
 /* the banner's gold rule + steel floor under each hero */
 .hero::after,.page-hero::after{height:90px;background:linear-gradient(180deg,transparent 0,transparent 30px,rgba(216,184,118,.85) 30px,rgba(216,184,118,.85) 31.5px,transparent 31.5px),linear-gradient(180deg,transparent 31px,rgba(90,99,109,.35) 31px,rgba(8,17,28,1) 100%)}
 .page-hero{padding-bottom:110px}
-/* coin logo straight from the banner */
-.logo-img{padding:0;border:none;background:none;border-radius:50%;box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 0 1px rgba(216,184,118,.35);filter:drop-shadow(0 4px 12px rgba(216,184,118,.25))}
-#loader img{padding:0;border:none;background:none;box-shadow:0 0 60px rgba(216,184,118,.3),0 20px 40px rgba(0,0,0,.6)}
+/* Brand logo */
+.logo-img{padding:0;border:none;background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 4px 12px rgba(216,184,118,.25))}
+#loader img{padding:0;border:none;background:none;border-radius:0;box-shadow:0 0 60px rgba(216,184,118,.3),0 20px 40px rgba(0,0,0,.6)}
 #loader{background:radial-gradient(circle at 50% 45%,#2b3d50,#08111c 70%)}
 .brand span{font-family:var(--font-oswald);font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand small{-webkit-text-fill-color:#a3b0bf;letter-spacing:.32em}
@@ -755,3 +755,18 @@ footer .logo-img{width:130px;height:130px}
 
 /* "Also serving" cross-links between location pages */
 .also-serving{padding:0 0 60px;text-align:center;color:var(--muted)}
+
+/* Header: taller bar with more breathing room, and a larger round badge logo */
+.nav{height:auto;min-height:124px;padding:18px 24px}
+header .logo-img{width:88px;height:88px}
+footer .logo-img{width:110px;height:110px}
+.brand{gap:16px;font-size:1.2rem}
+.page-hero{padding-top:180px}
+@media(max-width:960px){
+  .nav{min-height:88px;padding:12px 24px}
+  header .logo-img{width:64px;height:64px}
+  .brand{gap:12px;font-size:1.05rem}
+  nav ul{top:88px}
+  nav ul#menu{max-height:calc(100vh - 88px)}
+  .page-hero{padding-top:140px}
+}

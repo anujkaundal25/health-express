@@ -10,7 +10,7 @@ export function Footer() {
         <div className="foot-grid">
           <div>
             <Link href="/" className="brand" style={{ marginBottom: 18 }}>
-              <Image className="logo-img" src="/images/logo-coin.png" alt="Health Express Ambulette logo" width={130} height={130} />
+              <Image className="logo-img" src="/images/logo-badge.png" alt="Health Express Ambulette logo" width={110} height={110} />
               <span>Health Express<small>AMBULETTE</small></span>
             </Link>
             <h4 style={{ marginTop: 22 }}>Follow Us</h4>

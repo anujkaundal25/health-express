@@ -43,7 +43,7 @@ const jsonLd = {
       "@id": `${site.url}/#business`,
       name: site.legalName,
       url: `${site.url}/`,
-      logo: `${site.url}/images/logo-coin.png`,
+      logo: `${site.url}/images/logo.png`,
       image: `${site.url}/images/home/fleet-hero.jpg`,
       telephone: "+19175143080",
       email: site.email,

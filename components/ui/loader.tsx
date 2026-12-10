@@ -19,7 +19,7 @@ export default function Loader() {
   return (
     <div id="loader" className={done ? "done" : ""} aria-hidden="true">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/logo-coin.png" alt="" />
+      <img src="/images/logo-badge.png" alt="" />
       <svg viewBox="0 0 260 50">
         <polyline fill="none" stroke="#c9a55c" strokeWidth="2" points="0,30 90,30 100,22 108,38 120,4 134,46 146,30 160,26 172,30 260,30" />
       </svg>
