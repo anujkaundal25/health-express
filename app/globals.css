@@ -49,10 +49,10 @@ nav a:hover::after,nav a.active::after{width:100%}
 .hero-content{position:relative;z-index:2;max-width:740px;padding-top:40px;margin-top:-6vh}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-light);margin-bottom:22px}
 .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
-.hero-eyebrow{justify-content:center;gap:10px;max-width:100%;padding:14px 24px;border:1px solid rgba(233,210,156,.85);border-radius:9999px;background:linear-gradient(135deg,#f4e3b2,#d9b876);color:#08111c;font-size:.78rem;font-weight:800;letter-spacing:.13em;box-shadow:0 12px 30px rgba(200,167,101,.3),inset 0 1px 0 rgba(255,255,255,.5)}
+.hero-eyebrow{justify-content:center;gap:5px;max-width:100%;margin-top:24px;padding:5px 9px;border:1px solid rgba(233,210,156,.65);border-radius:9999px;background:linear-gradient(135deg,#f4e3b2,#d9b876);color:#08111c;font-size:.55rem;font-weight:800;letter-spacing:.09em;box-shadow:0 4px 10px rgba(200,167,101,.18),inset 0 1px 0 rgba(255,255,255,.5)}
 .hero-eyebrow::before{display:none}
-.hero-eyebrow-icon{display:grid;flex:none;width:24px;height:24px;place-items:center}
-.hero-eyebrow-icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hero-eyebrow-icon{display:grid;flex:none;width:14px;height:14px;place-items:center}
+.hero-eyebrow-icon svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .hero h1{font-size: clamp(1.8rem, 6.5vw, 4.5rem);line-height:1.08;margin-bottom:24px;text-shadow:0 8px 40px rgba(0,0,0,.4)}
 .hero h1 span{display:block;white-space:nowrap}
 .hero p{font-size:1.1rem;color:var(--muted);margin-bottom:38px;max-width:560px}
@@ -274,7 +274,7 @@ footer li a:hover{color:var(--gold-light)}
 .ph-lift{background-image:url(/images/home/wheelchair-lift.jpg)}
 .ph-interior{background-image:url(/images/home/van-interior.jpg)}
 .ph-stairs{background-image:url(/images/home/stairs-assist.jpg)}
-.ph-stretcher{background-image:url(/images/stretcher.webp)}
+.ph-stretcher{background-image:url(/images/stretcher1.webp)}
 .photo{background-size:cover;background-position:center}
 .ph-card.ph-stretcher{background-position:right center}
 .card-photo{height:190px;margin:-40px -32px 26px;border-radius:var(--radius) var(--radius) 0 0;position:relative;overflow:hidden}
@@ -347,9 +347,9 @@ footer li a:hover{color:var(--gold-light)}
   .info-card{transform:none}
 }
 @media(max-width:560px){
-  .hero-eyebrow{gap:8px;padding:11px 16px;font-size:.66rem;letter-spacing:.08em}
-  .hero-eyebrow-icon{width:21px;height:21px}
-  .hero-eyebrow-icon svg{width:21px;height:21px}
+  .hero-eyebrow{gap:4px;padding:4px 7px;font-size:.48rem;letter-spacing:.06em}
+  .hero-eyebrow-icon{width:12px;height:12px}
+  .hero-eyebrow-icon svg{width:12px;height:12px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
@@ -521,6 +521,8 @@ nav ul{gap:22px}
 .svc-block{display:flex;gap:24px;padding:32px;border-radius:20px;margin-bottom:22px;border:1px solid rgba(200,167,101,.22);background:linear-gradient(160deg,rgba(62,79,98,.25),rgba(16,28,42,.75))}
 .svc-block h2{font-size:1.5rem;margin-bottom:10px;text-transform:none}
 .svc-block p{color:var(--muted)}
+.service-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:24px}
+.service-gallery img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid rgba(200,167,101,.35);border-radius:16px;box-shadow:0 16px 36px rgba(0,0,0,.3)}
 .svc-side{position:sticky;top:100px}
 .side-card{padding:30px;border-radius:22px;border:1px solid rgba(200,167,101,.35);background:linear-gradient(160deg,var(--blue-700),var(--blue-800));box-shadow:0 30px 70px rgba(0,0,0,.45)}
 .side-card h3{font-size:1.5rem;color:var(--gold-light);margin-bottom:8px}

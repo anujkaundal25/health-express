@@ -43,6 +43,7 @@ export type ServicePage = {
   photo: string; // css photo class (cards)
   heroPhoto: string; // css photo class for the page banner (Vercel photo)
   image: string; // path for OG image
+  gallery?: { src: string; alt: string }[];
   metaTitle: string;
   metaDescription: string;
   intro: string;
@@ -213,7 +214,11 @@ export const servicePages: ServicePage[] = [
     icon: "stretcher",
     photo: "ph-stretcher",
     heroPhoto: "ph-stretcher",
-    image: "/images/stretcher.webp",
+    image: "/images/stretcher1.webp",
+    gallery: [
+      { src: "/images/stretcher1.webp", alt: "Care team assisting a passenger on a stretcher into a transport van" },
+      { src: "/images/stretcher2.webp", alt: "Caregiver supporting a passenger during stretcher transportation" },
+    ],
     metaTitle: "Stretcher Services NYC | Health Express Ambulette",
     metaDescription:
       "Request non-emergency stretcher transportation in NYC. Contact Health Express Ambulette to discuss trip details and confirm availability.",
@@ -335,6 +340,8 @@ export const fleetPhotos = [
   { src: "/images/home/wheelchair-lift.jpg", alt: "Driver helping a senior woman in a wheelchair onto the van's wheelchair lift" },
   { src: "/images/home/work1.webp", alt: "Health Express Ambulette van with side ramp outside a hospital entrance" },
   { src: "/images/home/work4.webp", alt: "Driver pushing a wheelchair passenger up the rear ramp of a Health Express van" },
+  { src: "/images/stretcher1.webp", alt: "Care team assisting a passenger on a stretcher into a transport van" },
+  { src: "/images/stretcher2.webp", alt: "Caregiver supporting a passenger during stretcher transportation" },
 ];
 
 export const bookingOptions = ["Livery", "Ambulette", "Wheelchair", "Stretcher", "2 Man Assist"];

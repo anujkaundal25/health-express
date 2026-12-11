@@ -7,14 +7,18 @@ const FALLBACK = "/images/home/fleet-hero.jpg";
 /** Rotating 3D ring of real fleet photos. Pauses on hover. */
 export default function FleetCarousel() {
   const n = fleetPhotos.length;
-  const radius = 300; // distance of each photo from the ring centre (px)
+  // Distance of each photo from the ring centre (px), sized so neighbouring
+  // photos (300px wide) leave a small gap instead of overlapping.
+  const itemWidth = 300;
+  const gap = 28;
+  const radius = Math.round((itemWidth + gap) / (2 * Math.tan(Math.PI / n)));
   return (
     <section className="gallery" aria-label="Our fleet photos">
       <div className="wrap">
         <div className="sec-head reveal">
           <div className="eyebrow">Our Fleet</div>
           <h2>
-            Wheelchair Accessible <span className="gold">Vans</span>
+            Wheelchair &amp; Stretcher <span className="gold">Transport</span>
           </h2>
           <p>Safe, reliable and comfortable rides across Brooklyn and Staten Island.</p>
           <div className="divider" />

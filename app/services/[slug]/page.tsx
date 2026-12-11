@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CallBand, ServicesGrid } from "@/components/shared/blocks";
@@ -62,6 +63,13 @@ export default async function ServicePage({ params }: Props) {
       <section style={{ paddingTop: 70 }}>
         <div className="wrap svc-layout">
           <div className="svc-main">
+            {s.gallery && (
+              <div className="service-gallery reveal" aria-label={`${s.title} photos`}>
+                {s.gallery.map(({ src, alt }) => (
+                  <Image key={src} src={src} alt={alt} width={768} height={512} />
+                ))}
+              </div>
+            )}
             {s.sections.map((sec) => (
               <div className="svc-block reveal" key={sec.heading}>
                 <div className="icon3d small"><Icon name={s.icon} /></div>
