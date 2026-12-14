@@ -2,7 +2,7 @@
 
 import { fleetPhotos } from "@/components/data/site";
 
-const FALLBACK = "/images/home/fleet-hero.jpg";
+const FALLBACK = "/images/home/fleet-hero.webp";
 
 /** Rotating 3D ring of real fleet photos. Pauses on hover. */
 export default function FleetCarousel() {

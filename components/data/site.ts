@@ -69,7 +69,7 @@ export const servicePages: ServicePage[] = [
     icon: "van",
     photo: "ph-hero",
     heroPhoto: "ph-slide1",
-    image: "/images/home/fleet-hero.jpg",
+    image: "/images/home/fleet-hero.webp",
     metaTitle: "Ambulette Services in NYC | Health Express Ambulette",
     metaDescription:
       "Wheelchair-accessible ambulette services in Brooklyn and across NYC. Medicaid accepted, two-man stair assist, 24/7 dispatch. Call 1-917-514-3080.",
@@ -98,7 +98,7 @@ export const servicePages: ServicePage[] = [
     icon: "heart",
     photo: "ph-interior",
     heroPhoto: "ph-van4",
-    image: "/images/home/van-interior.jpg",
+    image: "/images/home/van-interior.webp",
     metaTitle: "Private Medical Transportation NYC | Health Express Ambulette",
     metaDescription:
       "Luxury private non-emergency medical transportation in NYC. Comfortable, on-time rides to doctors, clinics and hospitals. Credit cards accepted. Call (917) 514-3080.",
@@ -127,7 +127,7 @@ export const servicePages: ServicePage[] = [
     icon: "stairs",
     photo: "ph-stairs",
     heroPhoto: "ph-slide4",
-    image: "/images/home/stairs-assist.jpg",
+    image: "/images/home/stairs-assist.webp",
     metaTitle: "Two Men Assist Over Stairs Ambulette NYC | Health Express Ambulette",
     metaDescription:
       "Live on a 2nd or 3rd floor with no elevator? Two or four trained staff safely carry you over stairs to your ambulette. Up to 650 lb. Call (917) 514-3080.",
@@ -156,7 +156,7 @@ export const servicePages: ServicePage[] = [
     icon: "hospital",
     photo: "ph-lift",
     heroPhoto: "ph-slide3",
-    image: "/images/home/wheelchair-lift.jpg",
+    image: "/images/home/wheelchair-lift.webp",
     metaTitle: "Medicaid Ambulette Service Brooklyn & NYC | Health Express Ambulette",
     metaDescription:
       "Medicaid ambulette transportation for elderly and disabled patients in NYC. Registered NY State Medicaid provider. Non-emergency rides to medical appointments.",
@@ -185,7 +185,7 @@ export const servicePages: ServicePage[] = [
     icon: "wheelchair",
     photo: "ph-lift",
     heroPhoto: "ph-slide2",
-    image: "/images/home/wheelchair-lift.jpg",
+    image: "/images/home/wheelchair-lift.webp",
     metaTitle: "Wheelchair Transportation NYC | Health Express Ambulette",
     metaDescription:
       "Wheelchair handicapped transportation in NYC: lift-equipped vans with secure wheelchair locks and A/C, door-to-door. Open 24/7. Call (917) 514-3080.",
@@ -335,9 +335,9 @@ export const steps = [
 
 // Each photo shows something different, so each has its own alt text.
 export const fleetPhotos = [
-  { src: "/images/home/ambulance-service.jpeg", alt: "Wheelchair rider on the hydraulic rear lift of an ambulette van with an attendant" },
-  { src: "/images/home/stairs-assist.jpg", alt: "Two Health Express crew members carrying a senior down brownstone stairs in a stair chair" },
-  { src: "/images/home/wheelchair-lift.jpg", alt: "Driver helping a senior woman in a wheelchair onto the van's wheelchair lift" },
+  { src: "/images/home/ambulance-service.webp", alt: "Wheelchair rider on the hydraulic rear lift of an ambulette van with an attendant" },
+  { src: "/images/home/stairs-assist.webp", alt: "Two Health Express crew members carrying a senior down brownstone stairs in a stair chair" },
+  { src: "/images/home/wheelchair-lift.webp", alt: "Driver helping a senior woman in a wheelchair onto the van's wheelchair lift" },
   { src: "/images/home/work1.webp", alt: "Health Express Ambulette van with side ramp outside a hospital entrance" },
   { src: "/images/home/work4.webp", alt: "Driver pushing a wheelchair passenger up the rear ramp of a Health Express van" },
   { src: "/images/stretcher1.webp", alt: "Care team assisting a passenger on a stretcher into a transport van" },

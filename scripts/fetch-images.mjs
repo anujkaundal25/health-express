@@ -10,7 +10,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..", "public");
 
 const files = [
   ["/images/Logo.jpg", "/images/logo.jpg"],
-  ["/images/Home/ambulanceService.jpeg", "/images/home/ambulance-service.jpeg"],
+  ["/images/Home/ambulanceService.jpeg", "/images/home/ambulance-service.webp"],
   ...[1, 2, 3, 4].map((n) => [`/images/hero/slide-${n}.jpg`, `/images/hero/slide-${n}.jpg`]),
   ...[1, 2, 3, 4, 5, 6, 7].map((n) => [`/images/fleet/van-${n}.jpg`, `/images/fleet/van-${n}.jpg`]),
 ];

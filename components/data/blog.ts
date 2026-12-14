@@ -343,7 +343,7 @@ const blog: BlogPost[] = [
 
       ### Who Needs Non-Emergency Medical Transportation in NYC? ###
 
-      ![Two Health Express crew members carry a senior down a Brooklyn brownstone stoop in a stair chair](/images/home/stairs-assist.jpg)
+      ![Two Health Express crew members carry a senior down a Brooklyn brownstone stoop in a stair chair](/images/home/stairs-assist.webp)
 
       In our experience, most riders fall into one of these groups:
 
@@ -387,7 +387,7 @@ const blog: BlogPost[] = [
 
       ### How to Book Non-Emergency Medical Transportation with Health Express ###
 
-      ![A Health Express driver helps a smiling senior in a wheelchair onto the van's hydraulic lift](/images/home/wheelchair-lift.jpg)
+      ![A Health Express driver helps a smiling senior in a wheelchair onto the van's hydraulic lift](/images/home/wheelchair-lift.webp)
 
       1. **Call or request a callback.** Our phone line, [917-514-3080](tel:+19175143080), is open 24 hours a day, 7 days a week.
       2. **Schedule your pickup.** Choose a date and time [online](/schedule/) or by phone. Same-day requests are handled by phone.
@@ -398,7 +398,7 @@ const blog: BlogPost[] = [
 
       ### What Makes a Safe NEMT Provider? A Checklist for Families ###
 
-      ![Inside a wheelchair-accessible van: a wheelchair locked to the floor with four-point straps](/images/home/van-interior.jpg)
+      ![Inside a wheelchair-accessible van: a wheelchair locked to the floor with four-point straps](/images/home/van-interior.webp)
 
       Before you trust anyone with a parent or patient, check these points:
 

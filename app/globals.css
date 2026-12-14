@@ -270,10 +270,10 @@ footer li a:hover{color:var(--gold-light)}
 
 
 /* REAL PHOTOS */
-.ph-hero{background-image:url(/images/home/fleet-hero.jpg)}
-.ph-lift{background-image:url(/images/home/wheelchair-lift.jpg)}
-.ph-interior{background-image:url(/images/home/van-interior.jpg)}
-.ph-stairs{background-image:url(/images/home/stairs-assist.jpg)}
+.ph-hero{background-image:url(/images/home/fleet-hero.webp)}
+.ph-lift{background-image:url(/images/home/wheelchair-lift.webp)}
+.ph-interior{background-image:url(/images/home/van-interior.webp)}
+.ph-stairs{background-image:url(/images/home/stairs-assist.webp)}
 .ph-stretcher{background-image:url(/images/stretcher1.webp)}
 .photo{background-size:cover;background-position:center}
 .ph-card.ph-stretcher{background-position:right center}
@@ -698,7 +698,7 @@ h1,h2{letter-spacing:.02em}
 .page-hero{padding-bottom:110px}
 /* Brand logo */
 .logo-img{padding:0;border:none;background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 4px 12px rgba(216,184,118,.25))}
-#loader img{padding:0;border:none;background:none;border-radius:0;box-shadow:0 0 60px rgba(216,184,118,.3),0 20px 40px rgba(0,0,0,.6)}
+#loader img{padding:0;border:none;background:none;border-radius:0;box-shadow:none;filter:drop-shadow(0 4px 12px rgba(216,184,118,.25))}
 #loader{background:radial-gradient(circle at 50% 45%,#2b3d50,#08111c 70%)}
 .brand span{font-family:var(--font-oswald);font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand small{-webkit-text-fill-color:#a3b0bf;letter-spacing:.32em}
@@ -726,18 +726,18 @@ footer .logo-img{width:130px;height:130px}
 
 /* Photos from health-express-rho.vercel.app (downloaded by scripts/fetch-images.mjs).
    The second image is a bundled fallback shown if the Vercel photo is missing. */
-.ph-slide1{background-image:url(/images/hero/slide-1.jpg),url(/images/home/fleet-hero.jpg)}
-.ph-slide2{background-image:url(/images/hero/slide-2.jpg),url(/images/home/wheelchair-lift.jpg)}
-.ph-slide3{background-image:url(/images/hero/slide-3.jpg),url(/images/home/wheelchair-lift.jpg)}
-.ph-slide4{background-image:url(/images/hero/slide-4.jpg),url(/images/home/stairs-assist.jpg)}
-.ph-amb{background-image:url(/images/home/ambulance-service.jpeg),url(/images/home/fleet-hero.jpg)}
-.ph-van1{background-image:url(/images/fleet/van-1.jpg),url(/images/home/fleet-hero.jpg)}
-.ph-van2{background-image:url(/images/fleet/van-2.jpg),url(/images/home/van-interior.jpg)}
-.ph-van3{background-image:url(/images/fleet/van-3.jpg),url(/images/home/fleet-hero.jpg)}
-.ph-van4{background-image:url(/images/fleet/van-4.jpg),url(/images/home/van-interior.jpg)}
-.ph-van5{background-image:url(/images/fleet/van-5.jpg),url(/images/home/fleet-hero.jpg)}
-.ph-van6{background-image:url(/images/fleet/van-6.jpg),url(/images/home/wheelchair-lift.jpg)}
-.ph-van7{background-image:url(/images/fleet/van-7.jpg),url(/images/home/fleet-hero.jpg)}
+.ph-slide1{background-image:url(/images/hero/slide-1.webp),url(/images/home/fleet-hero.webp)}
+.ph-slide2{background-image:url(/images/hero/slide-2.webp),url(/images/home/wheelchair-lift.webp)}
+.ph-slide3{background-image:url(/images/hero/slide-3.webp),url(/images/home/wheelchair-lift.webp)}
+.ph-slide4{background-image:url(/images/hero/slide-4.jpg),url(/images/home/stairs-assist.webp)}
+.ph-amb{background-image:url(/images/home/ambulance-service.webp),url(/images/home/fleet-hero.webp)}
+.ph-van1{background-image:url(/images/fleet/van-1.webp),url(/images/home/fleet-hero.webp)}
+.ph-van2{background-image:url(/images/fleet/van-2.webp),url(/images/home/van-interior.webp)}
+.ph-van3{background-image:url(/images/fleet/van-3.webp),url(/images/home/fleet-hero.webp)}
+.ph-van4{background-image:url(/images/fleet/van-4.webp),url(/images/home/van-interior.webp)}
+.ph-van5{background-image:url(/images/fleet/van-5.webp),url(/images/home/fleet-hero.webp)}
+.ph-van6{background-image:url(/images/fleet/van-6.webp),url(/images/home/wheelchair-lift.webp)}
+.ph-van7{background-image:url(/images/fleet/van-7.webp),url(/images/home/fleet-hero.webp)}
 
 /* Trust bar (licensing & credentials) */
 .trust-bar{padding:22px 0;background:var(--blue-800);border-top:1px solid rgba(200,167,101,.22);border-bottom:1px solid rgba(200,167,101,.22)}

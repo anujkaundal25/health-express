@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     title: { default: site.title, template: "%s" },
     description: site.description,
     siteName: site.name,
-    images: [{ url: "/images/home/fleet-hero.jpg", width: 1536, height: 864, alt: "Health Express Ambulette van" }],
+    images: [{ url: "/images/home/fleet-hero.webp", width: 1536, height: 864, alt: "Health Express Ambulette van" }],
   },
-  twitter: { card: "summary_large_image", title: site.title, description: site.description, images: ["/images/home/fleet-hero.jpg"] },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description, images: ["/images/home/fleet-hero.webp"] },
 };
 
 export const viewport: Viewport = { themeColor: "#070f1f", width: "device-width", initialScale: 1 };
@@ -44,7 +44,7 @@ const jsonLd = {
       name: site.legalName,
       url: `${site.url}/`,
       logo: `${site.url}/images/logo.png`,
-      image: `${site.url}/images/home/fleet-hero.jpg`,
+      image: `${site.url}/images/home/fleet-hero.webp`,
       telephone: "+19175143080",
       email: site.email,
       foundingDate: String(site.since),

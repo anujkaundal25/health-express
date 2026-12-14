@@ -43,7 +43,7 @@ export default function PrivatePayTransportation() {
         <div className="private-pay-layout">
           <div className="private-pay-photo reveal">
             <Image
-              src="/images/home/van-interior.jpg"
+              src="/images/home/van-interior.webp"
               alt="Comfortable interior of a Health Express transportation van"
               fill
               sizes="(max-width: 960px) 100vw, 42vw"
