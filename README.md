@@ -1,6 +1,6 @@
 # Health Express Ambulette — Next.js 3D Website
 
-The 3D homepage design converted to **Next.js 15 (App Router, TypeScript)**. The content follows healthexpressambulette.com. The photos come from health-express-rho.vercel.app.
+The 3D homepage design converted to **Next.js 15 (App Router, TypeScript)**. The content follows healthexpressambulette.com. All website images are bundled locally in `public/`.
 
 *Prepared by SEO Team — Rank Mantra*
 
@@ -10,7 +10,7 @@ npm install
 npm run dev        # http://localhost:3000
 npm run build && npm start
 ```
-`npm run dev` and `npm run build` first run `scripts/fetch-images.mjs`. That script downloads the fleet, hero and logo photos from the Vercel site into `public/images/`. Files that are already there are skipped. If a download fails, the build still runs and the site shows a fallback photo instead.
+Images are served directly from `public/`; starting the development server and building the site do not fetch images from an external project.
 
 ## Pages
 | URL | Page |

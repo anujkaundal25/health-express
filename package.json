@@ -3,10 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "fetch-images": "node scripts/fetch-images.mjs",
-    "predev": "node scripts/fetch-images.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/fetch-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

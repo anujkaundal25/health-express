@@ -724,12 +724,11 @@ footer .logo-img{width:130px;height:130px}
 .marquee{background:linear-gradient(90deg,#101c2a,#26384b,#101c2a);border-color:rgba(216,184,118,.45)}
 .pill,.chips li{border-color:rgba(216,184,118,.5);background:linear-gradient(180deg,rgba(216,184,118,.10),rgba(216,184,118,.02))}
 
-/* Photos from health-express-rho.vercel.app (downloaded by scripts/fetch-images.mjs).
-   The second image is a bundled fallback shown if the Vercel photo is missing. */
+/* Local photos are bundled in public/images; the second image is the fallback. */
 .ph-slide1{background-image:url(/images/hero/slide-1.webp),url(/images/home/fleet-hero.webp)}
 .ph-slide2{background-image:url(/images/hero/slide-2.webp),url(/images/home/wheelchair-lift.webp)}
 .ph-slide3{background-image:url(/images/hero/slide-3.webp),url(/images/home/wheelchair-lift.webp)}
-.ph-slide4{background-image:url(/images/hero/slide-4.jpg),url(/images/home/stairs-assist.webp)}
+.ph-slide4{background-image:url(/images/home/stairs-assist.webp)}
 .ph-amb{background-image:url(/images/home/ambulance-service.webp),url(/images/home/fleet-hero.webp)}
 .ph-van1{background-image:url(/images/fleet/van-1.webp),url(/images/home/fleet-hero.webp)}
 .ph-van2{background-image:url(/images/fleet/van-2.webp),url(/images/home/van-interior.webp)}

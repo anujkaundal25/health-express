@@ -1,5 +1,5 @@
 // All website content lives here, so text can be changed without touching the components.
-// Content follows healthexpressambulette.com / health-express-rho.vercel.app.
+// Content follows healthexpressambulette.com.
 
 export const site = {
   name: "Health Express Ambulette",
