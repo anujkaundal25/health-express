@@ -100,15 +100,19 @@ export default function Hero3D() {
         <div className="van-bounce">
           <div className="van-shadow" />
           <div className="van-img" />
-          <span className="glow g-head" style={{ left: "50.65%", top: "56.71%" }} />
-          <span className="glow g-head" style={{ left: "69.40%", top: "56.94%" }} />
-          <span className="glow g-fog" style={{ left: "50.78%", top: "70.83%" }} />
-          <span className="glow g-amber" style={{ left: "47.79%", top: "28.94%" }} />
-          <span className="glow g-amber" style={{ left: "49.61%", top: "28.70%" }} />
-          <span className="glow g-amber" style={{ left: "51.56%", top: "28.94%" }} />
-          <span className="beam" style={{ left: "70.31%", top: "57.87%" }} />
-          <span className="road-glow" style={{ left: "49.48%", top: "79.86%" }} />
-          <span className="road-glow" style={{ left: "67.71%", top: "78.70%" }} />
+          {/* spinning rims, drawn over the wheels in the van image */}
+          <span className="wheel" style={{ left: "49.84%", top: "72.26%", width: "6.97%", ["--sx" as string]: 0.63 }}>
+            <i style={{ backgroundImage: "url(/images/hero/wheel-front.webp)" }} />
+          </span>
+          <span className="wheel" style={{ left: "21.00%", top: "65.18%", width: "5.11%", ["--sx" as string]: 0.48 }}>
+            <i style={{ backgroundImage: "url(/images/hero/wheel-rear.webp)" }} />
+          </span>
+          <span className="glow g-head" style={{ left: "60.41%", top: "52.60%" }} />
+          <span className="glow g-head" style={{ left: "76.85%", top: "53.13%" }} />
+          <span className="glow g-fog" style={{ left: "59.93%", top: "68.54%" }} />
+          <span className="beam" style={{ left: "76.85%", top: "53.50%" }} />
+          <span className="road-glow" style={{ left: "59.81%", top: "82.36%" }} />
+          <span className="road-glow" style={{ left: "74.16%", top: "79.70%" }} />
         </div>
       </div>
       <canvas className="layer" id="rainFx" ref={rainRef} />
