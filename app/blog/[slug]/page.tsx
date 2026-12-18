@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import blog, { BLOG_AUTHOR } from "@/components/data/blog";
-import JsonLd from "@/components/shared/json-ld";
+import JsonLd, { faqSchema } from "@/components/shared/json-ld";
 import Link from "next/link";
 import { site } from "@/components/data/site";
 import PageHero from "@/components/shared/page-hero";
@@ -60,7 +60,9 @@ function BlogContent({ content, slug }: { content: string; slug: string }) {
     <div className="blog-content">
       {sections.map((section, index) => {
         const image = section.match(/!\[([^\]]*)\]\(([^)]+)\)/);
-        if (!image) {
+        // Infographics (file name contains "-graphic") hold text, so they render full width
+        // inside the text flow instead of being cropped into a side-by-side feature card.
+        if (!image || image[2].includes("-graphic")) {
           const sectionType = section.startsWith("### Ambulette vs Ambulance vs Taxi ###")
             ? " blog-comparison-section"
             : section.startsWith("### How to Book an Ambulette in Brooklyn ###")
@@ -73,7 +75,23 @@ function BlogContent({ content, slug }: { content: string; slug: string }) {
 
           return (
             <div className={`blog-markdown blog-text-section${sectionType}`} key={index}>
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>{section}</ReactMarkdown>
+              <ReactMarkdown
+                remarkPlugins={[remarkGfm]}
+                components={{
+                  img: ({ src, alt }) => (
+                    <Image
+                      className="blog-graphic"
+                      src={typeof src === "string" ? src : ""}
+                      alt={alt ?? ""}
+                      width={1600}
+                      height={900}
+                      sizes="(max-width: 760px) calc(100vw - 48px), 860px"
+                    />
+                  ),
+                }}
+              >
+                {section}
+              </ReactMarkdown>
             </div>
           );
         }
@@ -155,9 +173,12 @@ export default async function BlogPostPage({ params }: Props) {
     publisher: { "@id": `${site.url}/#business` },
   };
 
+  const { faqs } = extractFaqs(post.content.trim().replace(/^[ \t]+/gm, ""));
+
   return (
     <>
       <JsonLd data={blogPosting} />
+      {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
       <PageHero
         eyebrow="Health Express Blog"
         title={post.title}

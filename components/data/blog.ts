@@ -20,7 +20,7 @@ const blog: BlogPost[] = [
     id: 1,
     slug: "ambulette-service-brooklyn-ny-guide",
     publishedAt: "2026-11-28",
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-18",
     relatedService: { label: "Ambulette Services", href: "/services/ambulette-services/" },
     img: "/blog/blog1.webp",
     title:
@@ -63,6 +63,8 @@ const blog: BlogPost[] = [
     - **Residents of walk-up buildings** who need help getting down the stairs
 
     - **Anyone travelling to tests** such as blood work, MRI or CT scans who cannot travel alone
+
+    Going to dialysis or another treatment several times a week? See how [standing orders for recurring ambulette rides](/blog/ambulette-service-brooklyn-ny-dialysis-standing-orders/) work.
 
     ### Ambulette vs Ambulance vs Taxi ###
 
@@ -475,6 +477,157 @@ const blog: BlogPost[] = [
       Ready to book? [Schedule your ride online](/schedule/) or call [917-514-3080](tel:+19175143080).
 
       *This article is for general information and does not replace medical advice. Medicaid rules can change; confirm current details with MAS or the New York State Department of Health.*
+    `,
+  },
+  {
+    id: 4,
+    slug: "ambulette-service-brooklyn-ny-dialysis-standing-orders",
+    publishedAt: "2026-12-18",
+    relatedService: { label: "Ambulette Services", href: "/services/ambulette-services/" },
+    img: "/blog/blog4.webp",
+    imgAlt: "Ambulette service in Brooklyn NY for dialysis and recurring treatments",
+    title:
+      "Ambulette Service in Brooklyn, NY for Dialysis and Recurring Treatments: How Standing Orders Work",
+    metaTitle: "Ambulette Service Brooklyn NY for Dialysis Rides | Health Express",
+    metaDescription:
+      "Need an ambulette service in Brooklyn, NY for dialysis or ongoing treatment? See how standing orders, Medicaid rides and stair assist work. Open 24/7.",
+    keywords: [
+      "ambulette service brooklyn ny",
+      "ambulette for dialysis Brooklyn",
+      "recurring medical transportation Brooklyn",
+      "standing order ambulette",
+      "Medicaid ambulette Brooklyn",
+      "wheelchair transportation to dialysis NYC",
+    ],
+    content: `
+      If you or someone you love goes to dialysis three times a week, you already know the hardest part isn't always the treatment. It's getting there. Every single time. On cold mornings, after a long night, from a third-floor walk-up, and back home again when you're tired and drained.
+
+      A dependable ambulette service in Brooklyn, NY takes that worry off your plate. And for anyone with a regular treatment schedule, the smartest way to use one is a standing order: one setup, and your rides simply repeat on the days you need them. This guide explains how standing orders work, who they help, how Medicaid fits in, and what a typical treatment day looks like with Health Express Ambulette.
+
+      ### Why Recurring Treatments Need a Reliable Ambulette Service in Brooklyn ###
+
+      ![Patient receiving dialysis treatment in New York](/blog/blog4-dialysis.webp)
+
+      Missing a one-time checkup is an inconvenience. Missing dialysis, chemotherapy or radiation can set treatment back and affect your health. That's why patients with ongoing care need transportation that is consistent, not just available.
+
+      Buses, subways and rideshares often don't work for these patients. Many use a wheelchair, feel weak after treatment, or live in buildings with stairs and no elevator. An [ambulette](/services/ambulette-services/) is built for exactly this: a wheelchair-accessible van with a lift, secure wheelchair locks and a trained driver who helps you from your door to the treatment chair and back.
+
+      ### What Is a Standing Order for Ambulette Rides? ###
+
+      A standing order is a recurring ride schedule that is set up once and then repeats automatically. Instead of calling to book every trip, your pickup days, times and addresses are saved, and your rides happen on the same schedule every week.
+
+      ![How a standing order for ambulette service in Brooklyn NY works](/blog/blog4-standing-order-graphic.webp)
+
+      With a standing order you get:
+
+      - **No re-booking:** your rides repeat on your treatment days without a new call each time
+      - **Consistent pickup times** that match your appointment slot
+      - **A return trip home** planned around your treatment, not left to chance
+      - **Less stress for caregivers,** who no longer have to arrange every ride
+
+      If your schedule changes, for example a new chair time or a hospital stay, one call updates the order.
+
+      ### Who Benefits Most from Recurring Ambulette Rides? ###
+
+      Standing orders are a good fit for anyone with a set, repeating schedule of care, including patients going to:
+
+      - **Dialysis,** usually three days a week
+      - **Chemotherapy or radiation** cycles at cancer centers
+      - **Physical, occupational or wound care therapy** over several weeks
+      - **Adult day care programs** and regular specialist follow-ups
+
+      Our team also serves patients after hospital discharge, people who need [stretcher services](/services/stretcher-services/), and families who need [wheelchair transportation](/services/wheelchair-handicapped-transportation/) for regular visits.
+
+      ### How to Set Up Recurring Ambulette Service in Brooklyn, NY ###
+
+      Setting up a standing order is simple. Here's how it works with Health Express Ambulette:
+
+      1. **Call us or book online.** Reach our team at [1-917-514-3080](tel:+19175143080) or use the [online booking form](/schedule/). We're open 24/7.
+      2. **Share your schedule.** Tell us your treatment days, appointment times, pickup address and the treatment center address.
+      3. **Tell us about mobility needs.** Let us know if the patient uses a wheelchair or needs a stretcher, and whether there are stairs at home.
+      4. **Confirm payment.** We'll help you understand whether the trips can go through Medicaid, or set up private pay by credit card.
+      5. **Ride on schedule.** Your driver calls about 15 minutes before each pickup, so you're never left waiting at the door.
+
+      ![What to have ready when booking an ambulette in Brooklyn](/blog/blog4-booking-checklist-graphic.webp)
+
+      ### Using Medicaid for Recurring Ambulette Rides ###
+
+      For many Brooklyn patients, Medicaid can cover ambulette trips to medical appointments when the ride is medically necessary. In New York, Medicaid transportation is arranged through the state's transportation manager, Medical Answering Services (MAS). Your doctor, dialysis center or other provider usually needs to confirm that you need ambulette-level transport before trips are approved.
+
+      For treatments that repeat on a schedule, approval can often cover a series of trips, so you don't start from scratch for every ride. Health Express Ambulette is a New York State Medicaid provider and works with MAS, so our team can help you through the steps. Learn more on our [Medicaid ambulette service](/services/medicaid-ambulette-service/) page.
+
+      Not on Medicaid? [Private medical transportation](/services/private-medical-transportation/) is available and can be paid by credit card. Coverage rules can change and depend on each patient, so it's always worth confirming eligibility before the first ride.
+
+      ### What a Typical Dialysis Day Looks Like ###
+
+      ![Two-person stair assist for an ambulette patient in a Brooklyn walk-up](/blog/blog4-stair-assist.webp)
+
+      Here's what a regular treatment day looks like once your standing order is in place:
+
+      - **A heads-up call:** your driver calls about 15 minutes before arriving.
+      - **Door-to-door help:** the driver meets you at your door, not at the curb.
+      - **Help with stairs:** if you live in a walk-up, our [two men assist over stairs](/services/two-men-assist-over-stairs/) service uses trained staff to carry you safely up or down.
+      - **A secure ride:** your wheelchair is locked in place in a high-roof van with heating and air conditioning.
+      - **Drop-off at the unit:** we bring you to the right entrance of your treatment center.
+      - **The ride home:** your return trip is coordinated around your treatment, and we bring you back inside your home.
+
+      Our drivers are CPR-trained and speak English, Spanish and Russian, which helps many families across Brooklyn feel more comfortable from the first ride.
+
+      ### Tips for Patients and Caregivers ###
+
+      ![Inside a wheelchair-accessible Health Express ambulette van](/blog/blog4-van-interior.webp)
+
+      - **Keep a ride folder** with the patient's Medicaid ID, the treatment center's address and our phone number.
+      - **Tell us right away about schedule changes,** holidays or hospital stays so the standing order can be paused or updated.
+      - **Dress in layers and bring a light blanket.** Many patients feel cold after dialysis.
+      - **Have a small bag ready** with water (if allowed), snacks your care team approves, and any paperwork the center needs.
+      - **Plan for a companion** if the patient needs support. Let us know when booking if a family member or aide will ride along.
+
+      ### Why Brooklyn Families Choose Health Express Ambulette ###
+
+      ![Health Express Ambulette van serving patients in Brooklyn NY](/blog/blog4-van.webp)
+
+      Since 2009, Health Express Ambulette has helped patients and healthcare facilities across New York City get to their care safely. Families trust us for recurring rides because we offer:
+
+      - **24/7 service,** including weekends and same-day requests by phone
+      - **USDOT and NYSDOT licensed vehicles** and HIPAA-compliant service
+      - **CPR-trained drivers** who help door to door
+      - **Standing orders** for dialysis, chemo and other regular treatments
+      - **Medicaid accepted,** plus private pay options
+
+      ### Areas We Serve in Brooklyn and Beyond ###
+
+      We provide [ambulette service across Brooklyn](/ambulette-service-brooklyn/), including all Brooklyn ZIP codes and neighborhoods such as Bay Ridge, Bensonhurst, Borough Park, Flatbush, Sheepshead Bay, Brighton Beach and Coney Island. See our [South Brooklyn ambulette](/south-brooklyn-ambulette/) page for more. We also serve Staten Island, Queens, Manhattan, the Bronx and Nassau County.
+
+      New to ambulettes? Start with our [complete guide to ambulette service in Brooklyn, NY](/blog/ambulette-service-brooklyn-ny-guide/) or our guide to [non-emergency medical transportation in NYC](/blog/non-emergency-medical-transportation-nyc/).
+
+      ### Frequently Asked Questions ###
+
+      **Can I schedule ambulette rides three days a week for dialysis?**
+
+      Yes. A standing order lets you set up rides on the same days and times every week, such as Monday, Wednesday and Friday, so you don't have to book each trip.
+
+      **What if my treatment schedule changes?**
+
+      Just call our team. We can update your pickup times, add or remove days, or pause the standing order during a hospital stay or holiday.
+
+      **Does Medicaid cover recurring ambulette rides in Brooklyn?**
+
+      Medicaid may cover ambulette rides when they are medically necessary and approved through MAS. Your provider usually needs to confirm your transport needs. We're a New York State Medicaid provider and can help you with the process.
+
+      **Can a dialysis center or nursing home book rides for a patient?**
+
+      Yes. We work with healthcare facilities as well as individual patients and families, and can coordinate recurring trips for patients in their care.
+
+      **Do your drivers speak languages other than English?**
+
+      Yes. Our drivers speak English, Spanish and Russian.
+
+      ### Set Up Your Recurring Rides Today ###
+
+      Treatment is hard enough. Getting there shouldn't be. Whether you need rides for dialysis, chemotherapy or ongoing therapy, our team will build a schedule that fits your care and keeps you on time, every time.
+
+      Call Health Express Ambulette at [1-917-514-3080](tel:+19175143080) or [book your ride online](/schedule/). We're available 24/7 at 155 Water Street, Brooklyn, NY 11201.
     `,
   },
 ];
